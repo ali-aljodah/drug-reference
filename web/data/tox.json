@@ -1,0 +1,543 @@
+[
+ {
+  "agent": "acetaminophen",
+  "name": {
+   "ar": "الباراسيتامول",
+   "en": "Paracetamol"
+  },
+  "signs": {
+   "ar": "مبكراً: غثيان، تقيؤ، تعرّق، توعك. تلف الكبد قد لا يظهر قبل 48 إلى 72 ساعة.",
+   "en": "Early: nausea, vomiting, sweating, malaise. Liver injury may not show for 48 to 72 hours."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "خذ مستوى الدم بعد 4 ساعات على الأقل من التناول.",
+    "en": "Take a level at least 4 hours after ingestion."
+   },
+   {
+    "ar": "وقت التناول مجهول، أو مرّت 8 ساعات، أو ظهرت علامات تسمم: ابدأ الترياق فوراً.",
+    "en": "Unknown time, 8 hours or more, or signs of toxicity: start the antidote now."
+   },
+   {
+    "ar": "خلال 8 ساعات والمستوى معروف: استخدم مخطط Rumack-Matthew المعدّل.",
+    "en": "Within 8 hours with a known level: use the revised Rumack-Matthew nomogram."
+   }
+  ],
+  "antidote": {
+   "ar": "acetylcysteine وريدياً: المجموع 300 mg/kg على 3 جرعات خلال 21 ساعة أو جرعتين خلال 20 ساعة. وزن 40 kg أو أقل: نظام الثلاث جرعات.",
+   "en": "IV acetylcysteine: 300 mg/kg total, as 3 doses over 21 h or 2 doses over 20 h. 40 kg or less: 3-bag regimen."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-21",
+    "setid": "8481d9f3-d2a5-457f-b92c-99445d063c8f",
+    "section": "overdosage",
+    "quote": "Early symptoms following a potentially hepatotoxic overdose may include: nausea, vomiting, diaphoresis, and general malaise. Clinical and laboratory evidence of hepatic toxicity may not be apparent until 48 to 72 hours post-ingestion. Treatment If an acetaminophen overdose is",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8481d9f3-d2a5-457f-b92c-99445d063c8f"
+   },
+   {
+    "src": "FDA label, 2025-04-30",
+    "setid": "472f158a-5ab9-4308-8e49-1116e6ea3d39",
+    "section": "dosage_and_administration",
+    "quote": "Obtain a plasma or serum sample to assay for acetaminophen concentration at least 4 hours after ingestion. If the time of acetaminophen ingestion is unknown: Administer a loading dose of ACETADOTE immediately. Obtain an",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39"
+   },
+   {
+    "src": "FDA label, 2025-04-30",
+    "setid": "472f158a-5ab9-4308-8e49-1116e6ea3d39",
+    "section": "dosage_and_administration",
+    "quote": "Total dosage of ACETADOTE is 300 mg/kg given intravenously as either: 3 separate doses infused over a total of 21 hours OR 2 separate doses infused over a total of 20",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39"
+   },
+   {
+    "src": "FDA label, 2025-04-30",
+    "setid": "472f158a-5ab9-4308-8e49-1116e6ea3d39",
+    "section": "dosage_and_administration",
+    "quote": "Patients 40 kg or less should receive the three-bag regimen. For",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39"
+   }
+  ]
+ },
+ {
+  "agent": "opioids",
+  "name": {
+   "ar": "الأفيونات: morphine، tramadol وغيرها",
+   "en": "morphine, tramadol and others"
+  },
+  "signs": {
+   "ar": "تثبيط التنفس، نعاس إلى غيبوبة، حدقة ضيقة، جلد بارد رطب، هبوط الضغط والنبض.",
+   "en": "Respiratory depression, somnolence to coma, constricted pupils, cold clammy skin, bradycardia, hypotension."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "الأولوية للتهوية والأكسجين.",
+    "en": "Ventilation and oxygen come first."
+   },
+   {
+    "ar": "راقب بعد الترياق: مفعوله قد ينتهي قبل الأفيون.",
+    "en": "Keep observing after the antidote: it may wear off before the opioid."
+   }
+  ],
+  "antidote": {
+   "ar": "naloxone للبالغين: 0.4 إلى 2 mg وريدياً كل 2 إلى 3 دقائق، وأعد النظر بالتشخيص بعد 10 mg. للأطفال: 0.01 mg/kg ثم 0.1 mg/kg.",
+   "en": "naloxone, adults: 0.4 to 2 mg IV every 2 to 3 min; question the diagnosis after 10 mg. Children: 0.01 mg/kg, then 0.1 mg/kg."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-01",
+    "setid": "9362eca1-2bc9-4f72-8895-0b9179bfeb2b",
+    "section": "overdosage",
+    "quote": "Acute overdose with morphine sulfate can be manifested by respiratory depression, somnolence progressing to stupor or coma, skeletal muscle flaccidity, cold and clammy skin, constricted pupils, and, in some cases, pulmonary edema, bradycardia, hypotension, hypoglycemia, partial or complete airway obstruction, atypical snoring,",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9362eca1-2bc9-4f72-8895-0b9179bfeb2b"
+   },
+   {
+    "src": "FDA label, 2026-05-27",
+    "setid": "8535cc84-ad4a-4d67-8480-fb5a2e3406f8",
+    "section": "dosage_and_administration",
+    "quote": "An initial dose of 0.4 mg to 2 mg of naloxone hydrochloride may be administered intravenously. If the desired degree of counteraction and improvement in respiratory functions is not obtained, it may be repeated at 2 to 3 minute intervals. If no response is observed after 10 mg of naloxone hydrochloride have been administered, the diagnosis of opioid induced or partial opioid induced toxicity should be questioned.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8535cc84-ad4a-4d67-8480-fb5a2e3406f8"
+   },
+   {
+    "src": "FDA label, 2026-05-27",
+    "setid": "8535cc84-ad4a-4d67-8480-fb5a2e3406f8",
+    "section": "dosage_and_administration",
+    "quote": "The usual initial dose in pediatric patients is 0.01 mg/kg body weight given I.V. If this dose does not result in the desired degree of clinical improvement, a subsequent dose of 0.1 mg/kg body weight may be",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8535cc84-ad4a-4d67-8480-fb5a2e3406f8"
+   }
+  ]
+ },
+ {
+  "agent": "benzodiazepines",
+  "name": {
+   "ar": "البنزوديازيبينات: diazepam وغيره",
+   "en": "diazepam and others"
+  },
+  "signs": {
+   "ar": "نعاس، تشوش، غيبوبة، ويزداد الخطر مع الأفيونات أو الكحول.",
+   "en": "Drowsiness, confusion, coma; worse with opioids or alcohol."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "العلاج الداعم هو الأساس.",
+    "en": "Supportive care is the mainstay."
+   },
+   {
+    "ar": "لا تعطِ الترياق لمدمن على البنزوديازيبين أو عند تسمم بمضادات الاكتئاب ثلاثية الحلقات: خطر اختلاج.",
+    "en": "Avoid the antidote in long-term benzodiazepine users or tricyclic overdose: seizure risk."
+   }
+  ],
+  "antidote": {
+   "ar": "flumazenil للبالغين: 0.2 mg خلال 30 ثانية، ثم 0.3 mg، ثم 0.5 mg كل دقيقة. معظم المرضى يستجيبون لـ 1 إلى 3 mg.",
+   "en": "flumazenil, adults: 0.2 mg over 30 s, then 0.3 mg, then 0.5 mg at 1-minute intervals. Most respond to 1 to 3 mg."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-12-18",
+    "setid": "3eefb01b-3d6a-a3eb-e063-6394a90a4829",
+    "section": "boxed_warning",
+    "quote": "USE OF FLUMAZENIL HAS BEEN ASSOCIATED WITH THE OCCURRENCE OF SEIZURES. THESE ARE MOST FREQUENT IN PATIENTS WHO HAVE BEEN ON BENZODIAZEPINES FOR LONG-TERM SEDATION OR IN OVERDOSE CASES WHERE PATIENTS ARE SHOWING SIGNS OF SERIOUS CYCLIC ANTIDEPRESSANT OVERDOSE. PRACTITIONERS SHOULD INDIVIDUALIZE THE DOSAGE OF FLUMAZENIL AND BE",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3eefb01b-3d6a-a3eb-e063-6394a90a4829"
+   },
+   {
+    "src": "FDA label, 2025-12-18",
+    "setid": "3eefb01b-3d6a-a3eb-e063-6394a90a4829",
+    "section": "dosage_and_administration",
+    "quote": "For initial management of a known or suspected benzodiazepine overdose, the recommended initial dose of flumazenil injection is 0.2 mg (2 mL) administered intravenously over 30 seconds. If the desired level of consciousness is not obtained after waiting 30 seconds, a further dose of 0.3 mg (3 mL) can be administered over another 30 seconds. Further doses of 0.5 mg (5 mL) can be administered over 30 seconds at 1-minute intervals up to a cumulative dose of 3 mg. Do not rush",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3eefb01b-3d6a-a3eb-e063-6394a90a4829"
+   },
+   {
+    "src": "FDA label, 2025-12-18",
+    "setid": "3eefb01b-3d6a-a3eb-e063-6394a90a4829",
+    "section": "dosage_and_administration",
+    "quote": "Most patients with a benzodiazepine overdose will respond to a cumulative dose of 1 mg to 3 mg of flumazenil injection, and doses beyond 3 mg do not reliably produce additional",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3eefb01b-3d6a-a3eb-e063-6394a90a4829"
+   }
+  ]
+ },
+ {
+  "agent": "digoxin",
+  "name": null,
+  "signs": {
+   "ar": "غثيان، تقيؤ، فقدان شهية، تعب، أي نوع من اضطراب النظم، وارتفاع البوتاسيوم في التسمم الشديد.",
+   "en": "Nausea, vomiting, anorexia, fatigue, almost any arrhythmia, and high potassium in severe toxicity."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "راقب ECG والبوتاسيوم. الذروة القلبية بعد 3 إلى 6 ساعات.",
+    "en": "Monitor ECG and potassium. Cardiac effects peak at 3 to 6 hours."
+   }
+  ],
+  "antidote": {
+   "ar": "DigiFab. حاد بكمية مجهولة: 20 فيال (ابدأ بـ 10). مزمن بلا مستوى: 6 فيال للبالغ، وفيال واحد لأقل من 20 kg. كمية معروفة: الفيالات = mg المتناولة ÷ 0.5. مستوى معروف: (ng/mL × kg) ÷ 100.",
+   "en": "DigiFab. Acute, unknown amount: 20 vials (start with 10). Chronic, no level: 6 vials for adults, 1 vial under 20 kg. Known amount: vials = mg ingested ÷ 0.5. Known level: (ng/mL × kg) ÷ 100."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2019-05-08",
+    "setid": "f6c7ca21-1c76-4838-8fb9-e1bec6001d8b",
+    "section": "overdosage",
+    "quote": "The most common signs and symptoms of digoxin toxicity are nausea, vomiting, anorexia, and fatigue that occur in 30-70% of patients who are overdosed. Extremely high serum concentrations produce hyperkalemia especially in patients with impaired renal function. Almost every type of cardiac arrhythmia has been associated with digoxin overdose and multiple rhythm disturbances in the same patient are common. Peak",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6c7ca21-1c76-4838-8fb9-e1bec6001d8b"
+   },
+   {
+    "src": "FDA label, 2026-04-13",
+    "setid": "49ee0505-77a0-1ff4-e063-6294a90a410e",
+    "section": "dosage_and_administration",
+    "quote": "Acute ingestion of unknown amounts of digoxin and toxicity in the absence of a serum digitalis concentration or estimated ingestion amount Administer 20 vials of DIGIFAB. Monitor for volume overload in small (< 20 Kg) children. Start with 10 vials followed by an additional 10 vials, if needed, to avoid a febrile reaction. Chronic digoxin toxicity in the absence of a serum digitalis concentration Administer 6 vials of DIGIFAB in Adults and Children ≥ 20 Kg. Administer 1 vial of DIGIFAB in Infants and Children < 20 Kg. Acute ingestion of known amounts of digoxin Dose (in vials) = Amount of digoxin ingested (in mg) 0.5 mg/vial Chronic digoxin toxicity and known serum digitalis concentration Dose (in vials) = (Serum digoxin ng/mL)(weight in kg) 100 2.1 Dosage General Guidelines: Adjust the",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=49ee0505-77a0-1ff4-e063-6294a90a410e"
+   }
+  ]
+ },
+ {
+  "agent": "iron",
+  "name": {
+   "ar": "الحديد",
+   "en": "ferrous salts"
+  },
+  "signs": {
+   "ar": "تقيؤ وإسهال وألم بطن وقد يتبعها هبوط دوران. النشرة المستخدمة هنا للترياق لا تفصّل المراحل.",
+   "en": "Vomiting, diarrhoea and abdominal pain, sometimes followed by cardiovascular collapse. The antidote label used here does not detail the stages."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "حدد طريق الترياق: عضلي بلا صدمة، ووريدي عند هبوط الدوران فقط.",
+    "en": "Choose the route: IM without shock; IV only in cardiovascular collapse."
+   }
+  ],
+  "antidote": {
+   "ar": "deferoxamine: 1000 mg ثم 500 mg كل 4 إلى 12 ساعة حسب الاستجابة. الأقصى 6000 mg/24 ساعة. الوريدي لا يتجاوز 15 mg/kg/ساعة للجرعة الأولى.",
+   "en": "deferoxamine: 1000 mg, then 500 mg every 4 to 12 h by response. Max 6000 mg/24 h. IV first dose no faster than 15 mg/kg/h."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-21",
+    "setid": "a7174843-5965-49fc-b842-f7eff7b48bbc",
+    "section": "dosage_and_administration",
+    "quote": "Acute Iron Intoxication : ( 2.1 ) Intramuscular Administration: Use for patients not in shock. Initial dose is 1,000 mg. Depending upon the clinical response, subsequent doses of 500 mg may be administered every 4 hours to 12 hours. Maximum dose is 6,000 mg in 24 hours. Intravenous Administration: Only for patients in a state of cardiovascular collapse. Initial dose is 1,000 mg at a rate not to exceed 15 mg/kg/hr. Depending upon the clinical response, subsequent doses of 500 mg may be administered every 4 hours to",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a7174843-5965-49fc-b842-f7eff7b48bbc"
+   }
+  ]
+ },
+ {
+  "agent": "methanol / ethylene glycol",
+  "name": {
+   "ar": "كحول الميثيل ومضاد التجمد",
+   "en": "windshield fluid, antifreeze"
+  },
+  "signs": {
+   "ar": "حماض استقلابي شديد. الميثانول يؤذي البصر، والإيثيلين غليكول يؤذي الكلى.",
+   "en": "Severe metabolic acidosis. Methanol harms vision; ethylene glycol harms the kidneys."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "ابدأ الترياق عند الشك ولا تنتظر.",
+    "en": "Start the antidote on suspicion."
+   },
+   {
+    "ar": "قيّم الحاجة لغسيل الكلى.",
+    "en": "Assess the need for hemodialysis."
+   }
+  ],
+  "antidote": {
+   "ar": "fomepizole: تحميل 15 mg/kg، ثم 10 mg/kg كل 12 ساعة 4 جرعات، ثم 15 mg/kg كل 12 ساعة حتى يقل التركيز عن 20 mg/dL. كل جرعة خلال 30 دقيقة. تتغير الفترات أثناء الغسيل.",
+   "en": "fomepizole: 15 mg/kg load, then 10 mg/kg q12h for 4 doses, then 15 mg/kg q12h until below 20 mg/dL. Each over 30 min. Intervals change during dialysis."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-10-26",
+    "setid": "1dea37fd-ec17-416e-b28e-980a87d49e1a",
+    "section": "dosage_and_administration",
+    "quote": "A loading dose of 15 mg/kg should be administered, followed by doses of 10 mg/kg every 12 hours for 4 doses, then 15 mg/kg every 12 hours thereafter until ethylene glycol or methanol concentrations are undetectable or have been reduced below 20 mg/dL, and the patient is asymptomatic with normal pH. All doses should be administered as a slow intravenous infusion over 30 minutes (see Administration",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a"
+   },
+   {
+    "src": "FDA label, 2023-10-26",
+    "setid": "1dea37fd-ec17-416e-b28e-980a87d49e1a",
+    "section": "indications_and_usage",
+    "quote": "Fomepizole injection is indicated as an antidote for ethylene glycol (such as antifreeze) or methanol poisoning, or for use in suspected ethylene glycol or methanol ingestion, either alone or in combination with hemodialysis (see",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a"
+   },
+   {
+    "src": "FDA label, 2023-10-26",
+    "setid": "1dea37fd-ec17-416e-b28e-980a87d49e1a",
+    "section": "clinical_pharmacology",
+    "quote": "Formic acid is primarily responsible for the metabolic acidosis and visual disturbances (e.g., decreased",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1dea37fd-ec17-416e-b28e-980a87d49e1a"
+   }
+  ]
+ },
+ {
+  "agent": "organophosphates",
+  "name": {
+   "ar": "المبيدات الفوسفورية العضوية",
+   "en": "pesticides"
+  },
+  "signs": {
+   "ar": "إفرازات غزيرة، تشنج قصبات، ضعف عضلات.",
+   "en": "Heavy secretions, bronchospasm, muscle weakness."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "انزع الملابس واغسل الجلد والشعر مع حماية المسعف.",
+    "en": "Remove clothing; wash skin and hair; protect the rescuer."
+   },
+   {
+    "ar": "صحح نقص الأكسجين قبل atropine.",
+    "en": "Correct hypoxia before atropine."
+   },
+   {
+    "ar": "راقب 48 إلى 72 ساعة على الأقل.",
+    "en": "Observe for at least 48 to 72 hours."
+   }
+  ],
+  "antidote": {
+   "ar": "atropine للبالغ: 2 إلى 4 mg وريدياً كل 5 إلى 10 دقائق حتى تجف الإفرازات. ثم pralidoxime: 1000 إلى 2000 mg، وتُعاد بعد ساعة إذا بقي الضعف. للأطفال: 20 إلى 50 mg/kg (الأقصى 2000 mg).",
+   "en": "atropine, adults: 2 to 4 mg IV every 5 to 10 min until secretions dry. Then pralidoxime 1000 to 2000 mg, repeated after 1 h if weakness persists. Children: 20 to 50 mg/kg (max 2000 mg)."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-04-01",
+    "setid": "2741d8fd-51c2-46be-880b-99f2b20a6137",
+    "section": "dosage_and_administration",
+    "quote": "Atropine should not be given in the presence of significant hypoxia due to the risk of atropine-induced ventricular fibrillation. In adults, atropine may be given intravenously in doses of 2 to 4 mg. This should be repeated at 5- to 10-minute intervals until full atropinization (secretions are inhibited) or signs of atropine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2741d8fd-51c2-46be-880b-99f2b20a6137"
+   },
+   {
+    "src": "FDA label, 2026-04-01",
+    "setid": "2741d8fd-51c2-46be-880b-99f2b20a6137",
+    "section": "dosage_and_administration",
+    "quote": "A second dose of 1000 to 2000 mg may be indicated after about one hour if muscle weakness has not been relieved. Additional doses",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2741d8fd-51c2-46be-880b-99f2b20a6137"
+   },
+   {
+    "src": "FDA label, 2026-04-01",
+    "setid": "2741d8fd-51c2-46be-880b-99f2b20a6137",
+    "section": "dosage_and_administration",
+    "quote": "Administer an initial intermittent infusion of 20-50 mg/kg (not to exceed 2000 mg/dose) over 15-30 minutes. A second",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2741d8fd-51c2-46be-880b-99f2b20a6137"
+   },
+   {
+    "src": "FDA label, 2026-04-01",
+    "setid": "2741d8fd-51c2-46be-880b-99f2b20a6137",
+    "section": "dosage_and_administration",
+    "quote": "care should be taken to keep the patient under observation for at least 48 to 72 hours. If dermal exposure has occurred, clothing should be removed and the hair and skin washed thoroughly with sodium bicarbonate or alcohol as",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2741d8fd-51c2-46be-880b-99f2b20a6137"
+   }
+  ]
+ },
+ {
+  "agent": "cyanide",
+  "name": {
+   "ar": "السيانيد ودخان الحرائق",
+   "en": "smoke inhalation"
+  },
+  "signs": {
+   "ar": "صداع، تشوش، ضيق نفس، اختلاج، غيبوبة، توسع حدقة، هبوط دوران.",
+   "en": "Headache, confusion, dyspnoea, seizures, coma, dilated pupils, cardiovascular collapse."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "أكسجين 100%. لا تؤخر العلاج بانتظار التحليل.",
+    "en": "100% oxygen. Do not wait for laboratory results."
+   }
+  ],
+  "antidote": {
+   "ar": "hydroxocobalamin للبالغ: 5 g خلال 15 دقيقة، ويمكن تكرار 5 g (المجموع 10 g).",
+   "en": "hydroxocobalamin, adults: 5 g over 15 min; a second 5 g may follow (10 g total)."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-04-27",
+    "setid": "d56fcc8d-bd64-46ab-b0c0-2124bd745a6b",
+    "section": "dosage_and_administration",
+    "quote": "Symptoms Headache Confusion Dyspnea Chest tightness Nausea Signs Altered Mental Status (e.g., confusion, disorientation) Seizures or Coma Mydriasis Tachypnea / Hyperpnea (early) Bradypnea / Apnea (late) Hypertension (early) / Hypotension (late) Cardiovascular collapse Vomiting Plasma",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b"
+   },
+   {
+    "src": "FDA label, 2023-04-27",
+    "setid": "d56fcc8d-bd64-46ab-b0c0-2124bd745a6b",
+    "section": "dosage_and_administration",
+    "quote": "The starting dose of CYANOKIT for adults is 5 g, administered by intravenous infusion over 15 minutes. One 5 g vial is a complete starting dose. ( 2.2 ) Depending upon the severity of the poisoning and the clinical response, a second dose of 5 g may be administered by intravenous infusion for a total dose of 10 g. (",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b"
+   }
+  ]
+ },
+ {
+  "agent": "methemoglobinemia",
+  "name": {
+   "ar": "ميتهيموغلوبين: nitrites، dapsone، benzocaine",
+   "en": "nitrites, dapsone, benzocaine"
+  },
+  "signs": {
+   "ar": "زرقة لا تتحسن بالأكسجين، صداع، ضيق نفس.",
+   "en": "Cyanosis that does not improve with oxygen, headache, dyspnoea."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "أوقف الدواء المسبب.",
+    "en": "Stop the cause."
+   },
+   {
+    "ar": "افحص G6PD: الترياق ممنوع عند نقصه.",
+    "en": "Check G6PD: the antidote is contraindicated in deficiency."
+   },
+   {
+    "ar": "انتبه لمتلازمة السيروتونين مع SSRI وMAOI.",
+    "en": "Watch for serotonin syndrome with SSRIs and MAOIs."
+   }
+  ],
+  "antidote": {
+   "ar": "methylene blue: 1 mg/kg وريدياً خلال 5 إلى 30 دقيقة، وتُعاد مرة بعد ساعة إذا بقي المستوى فوق 30%.",
+   "en": "methylene blue: 1 mg/kg IV over 5 to 30 min; repeat once after 1 h if the level stays above 30%."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-18",
+    "setid": "4f6848e5-35ed-4046-b13c-3032b5ba3232",
+    "section": "dosage_and_administration",
+    "quote": "Administer 1 mg/kg intravenously over 5-30 minutes. ( 2.1 ) If methemoglobin level remains above 30% or if clinical symptoms persist, give a repeat dose of up to 1 mg/kg one hour after the first dose. ( 2.1 )",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232"
+   },
+   {
+    "src": "FDA label, 2026-11-18",
+    "setid": "4f6848e5-35ed-4046-b13c-3032b5ba3232",
+    "section": "contraindications",
+    "quote": "Patients with glucose-6-phosphate dehydrogenase deficiency (G6PD) due to the risk of hemolytic",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232"
+   }
+  ]
+ },
+ {
+  "agent": "warfarin",
+  "name": null,
+  "signs": {
+   "ar": "نزف أو ارتفاع شديد في INR.",
+   "en": "Bleeding, or a very high INR."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "أوقف warfarin وافحص INR. النزف الخطير يحتاج عوامل تخثر أو بلازما مع الفيتامين.",
+    "en": "Stop warfarin and check INR. Serious bleeding needs clotting factors or plasma as well."
+   }
+  ],
+  "antidote": {
+   "ar": "phytonadione (vitamin K1): 2.5 إلى 10 mg، وحتى 25 mg بداية، حسب استجابة PT. النشرة تحذر من تفاعلات شديدة مع الوريدي.",
+   "en": "phytonadione (vitamin K1): 2.5 to 10 mg, up to 25 mg initially, guided by PT. The label warns of severe reactions with IV use."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-11",
+    "setid": "cfc0df9f-ee59-9e30-e053-2995a90ad449",
+    "section": "dosage_and_administration",
+    "quote": "To correct excessively prolonged prothrombin time caused by oral anticoagulant therapy—2.5 to 10 mg or up to 25 mg initially is recommended. In rare instances 50 mg may be required. Frequency and amount of subsequent doses should be determined by prothrombin time response or clinical condition (See WARNINGS ). If in 6 to 8",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cfc0df9f-ee59-9e30-e053-2995a90ad449"
+   }
+  ]
+ },
+ {
+  "agent": "methotrexate",
+  "name": null,
+  "signs": {
+   "ar": "تقرحات الفم، تثبيط نقي العظم، أذية كلوية. راجع نشرة methotrexate للتفصيل.",
+   "en": "Mouth ulcers, marrow suppression, kidney injury. See the methotrexate label for detail."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "راقب مستوى methotrexate والكرياتينين مع إرواء وقلونة البول.",
+    "en": "Follow methotrexate level and creatinine, with hydration and urine alkalinization."
+   }
+  ],
+  "antidote": {
+   "ar": "leucovorin بأسرع وقت: 10 mg/m² كل 6 ساعات حتى ينخفض المستوى تحت 0.01 µmol/L.",
+   "en": "leucovorin as soon as possible: 10 mg/m² q6h until the level is below 0.01 micromolar."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-09",
+    "setid": "d122b875-435e-4e00-b945-7a0546df95c2",
+    "section": "dosage_and_administration",
+    "quote": "Start as soon as possible after methotrexate overdosage or within 24 hours of delayed methotrexate elimination. ( 2.3 ) Administer VYKOURA 10 mg/m 2 intravenously or intramuscularly every 6 hours until methotrexate level is less than 0.01 micromolar (1 x 10 -8 M). (",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d122b875-435e-4e00-b945-7a0546df95c2"
+   }
+  ]
+ },
+ {
+  "agent": "amlodipine",
+  "name": {
+   "ar": "حاصرات قنوات الكالسيوم",
+   "en": "calcium channel blockers"
+  },
+  "signs": {
+   "ar": "هبوط ضغط شديد وتوسع وعائي، وقد يتسارع القلب.",
+   "en": "Marked hypotension and vasodilation, possibly with reflex tachycardia."
+  },
+  "steps": [
+   {
+    "ar": "أمّن مجرى الهواء والتنفس والدورة الدموية، واتصل بمركز السموم.",
+    "en": "Secure airway, breathing and circulation, and call a poison centre."
+   },
+   {
+    "ar": "مراقبة قلب وتنفس وضغط متكررة، ورفع الأطراف وإعطاء السوائل.",
+    "en": "Active cardiac and respiratory monitoring, frequent blood pressure, limb elevation and fluids."
+   },
+   {
+    "ar": "إذا لم يستجب: رافعات الضغط.",
+    "en": "If unresponsive: vasopressors."
+   }
+  ],
+  "antidote": null,
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-10",
+    "setid": "3f74ed2b-4712-4026-ac2c-9239a211dde3",
+    "section": "overdosage",
+    "quote": "If massive overdose should occur, initiate active cardiac and respiratory monitoring. Frequent blood pressure measurements are essential. Should hypotension occur, provide cardiovascular support including elevation of the extremities and the judicious administration of fluids. If hypotension remains unresponsive to these conservative measures, consider administration of vasopressors (such as phenylephrine) with attention to circulating volume and urine output. As amlodipine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3"
+   }
+  ]
+ }
+]

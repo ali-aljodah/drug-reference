@@ -1,0 +1,8 @@
+[{"id":"penicillin","ar":"البنسلينات","en":"Penicillins","match":["penicillin"],"cross":["cephalosporin","carbapenem"],"terms":["penicillins","penicillin","beta-lactam","beta-lactams"]},
+{"id":"cephalosporin","ar":"السيفالوسبورينات","en":"Cephalosporins","match":["cephalosporin"],"cross":["penicillin-class","carbapenem"],"terms":["cephalosporins","cephalosporin","beta-lactam","beta-lactams"]},
+{"id":"sulfonamide","ar":"السلفا","en":"Sulfonamides","match":["sulfonamide","sulfamethoxazole","sulfadiazine","sulfasalazine"],"cross":[],"terms":["sulfonamides","sulfonamide","sulfa"]},
+{"id":"nsaid","ar":"الأسبرين ومضادات الالتهاب","en":"Aspirin / NSAIDs","match":["nonsteroidal anti-inflammatory","aspirin"],"cross":[],"terms":["aspirin","NSAIDs","NSAID"]},
+{"id":"macrolide","ar":"الماكروليدات","en":"Macrolides","match":["macrolide"],"cross":[],"terms":["macrolides","macrolide"]},
+{"id":"quinolone","ar":"الكينولونات","en":"Quinolones","match":["quinolone"],"cross":[],"terms":["quinolones","quinolone","fluoroquinolones"]},
+{"id":"aminoglycoside","ar":"الأمينوغليكوزيدات","en":"Aminoglycosides","match":["aminoglycoside"],"cross":[],"terms":["aminoglycosides","aminoglycoside"]},
+{"id":"opioid","ar":"الأفيونات","en":"Opioids","match":["opioid agonist"],"cross":[],"terms":["opioids","morphine"]}]

@@ -1,0 +1,579 @@
+[
+ {
+  "drug": "warfarin",
+  "target": {
+   "ar": "إنزيم VKORC1",
+   "en": "VKORC1 enzyme"
+  },
+  "summary": {
+   "ar": "يمنع إعادة تنشيط فيتامين K، فتقل عوامل التخثر II وVII وIX وX.",
+   "en": "Blocks vitamin K recycling, lowering clotting factors II, VII, IX and X."
+  },
+  "path": [
+   {
+    "ar": "warfarin يرتبط بـ VKORC1",
+    "en": "warfarin binds VKORC1"
+   },
+   {
+    "ar": "توقف إعادة تدوير فيتامين K",
+    "en": "Vitamin K recycling stops",
+    "stop": true
+   },
+   {
+    "ar": "عوامل تخثر أقل: II, VII, IX, X",
+    "en": "Fewer factors II, VII, IX, X"
+   },
+   {
+    "ar": "تأخر التخثر",
+    "en": "Slower clotting"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "694e258d-86bd-440c-870b-a7d27fb1c467",
+    "section": "mechanism_of_action",
+    "quote": "Warfarin acts by inhibiting the synthesis of vitamin K-dependent clotting factors, which include Factors II, VII, IX, and X, and the anticoagulant proteins C and S. Vitamin K is an essential cofactor for the post ribosomal synthesis of the vitamin K-dependent clotting factors. Vitamin K promotes the biosynthesis of γ-carboxyglutamic acid residues in the proteins that are essential for biological activity. Warfarin is thought to interfere with clotting factor synthesis by inhibition of the C1 subunit of vitamin K epoxide reductase (VKORC1) enzyme",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=694e258d-86bd-440c-870b-a7d27fb1c467"
+   }
+  ]
+ },
+ {
+  "drug": "atorvastatin",
+  "target": {
+   "ar": "إنزيم HMG-CoA reductase في الكبد",
+   "en": "Hepatic HMG-CoA reductase"
+  },
+  "summary": {
+   "ar": "يثبط الخطوة المحددة لتصنيع الكولسترول، فيزيد الكبد مستقبلات LDL.",
+   "en": "Inhibits the rate-limiting step of cholesterol synthesis; the liver adds LDL receptors."
+  },
+  "path": [
+   {
+    "ar": "تثبيط HMG-CoA reductase",
+    "en": "HMG-CoA reductase inhibited",
+    "stop": true
+   },
+   {
+    "ar": "mevalonate والكولسترول ينخفضان",
+    "en": "Less mevalonate and cholesterol"
+   },
+   {
+    "ar": "مستقبلات LDL تزداد على الكبد",
+    "en": "More hepatic LDL receptors"
+   },
+   {
+    "ar": "LDL الدم ينخفض",
+    "en": "Plasma LDL falls"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-09",
+    "setid": "3e59aa97-5480-41e0-86b0-047e648b976d",
+    "section": "mechanism_of_action",
+    "quote": "Atorvastatin calcium is a selective, competitive inhibitor of HMG-CoA reductase, the rate-limiting enzyme that converts 3-hydroxy-3-methylglutaryl-coenzyme A to mevalonate, a precursor of sterols, including cholesterol. In animal models, atorvastatin calcium lowers plasma cholesterol and lipoprotein levels by inhibiting HMG-CoA reductase and cholesterol synthesis in the liver and by increasing the number of hepatic LDL receptors on the cell surface to enhance uptake and catabolism of LDL; atorvastatin calcium also reduces LDL production and the number",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e59aa97-5480-41e0-86b0-047e648b976d"
+   }
+  ]
+ },
+ {
+  "drug": "amlodipine",
+  "target": {
+   "ar": "قنوات الكالسيوم في العضلة الملساء للأوعية",
+   "en": "Calcium channels in vascular smooth muscle"
+  },
+  "summary": {
+   "ar": "يمنع دخول الكالسيوم، فترتخي الأوعية وينخفض الضغط.",
+   "en": "Blocks calcium entry, relaxing vessels and lowering blood pressure."
+  },
+  "path": [
+   {
+    "ar": "ارتباط بقناة الكالسيوم",
+    "en": "Binds the calcium channel"
+   },
+   {
+    "ar": "دخول Ca²⁺ يتوقف",
+    "en": "Ca²⁺ entry blocked",
+    "stop": true
+   },
+   {
+    "ar": "ارتخاء العضلة الملساء",
+    "en": "Smooth muscle relaxes"
+   },
+   {
+    "ar": "انخفاض الضغط",
+    "en": "Blood pressure falls"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-10",
+    "setid": "3f74ed2b-4712-4026-ac2c-9239a211dde3",
+    "section": "mechanism_of_action",
+    "quote": "Amlodipine is a dihydropyridine calcium antagonist (calcium ion antagonist or slow-channel blocker) that inhibits the transmembrane influx of calcium ions into vascular smooth muscle and cardiac muscle. Experimental data suggest",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3f74ed2b-4712-4026-ac2c-9239a211dde3"
+   }
+  ]
+ },
+ {
+  "drug": "lisinopril",
+  "target": {
+   "ar": "الإنزيم المحوّل ACE",
+   "en": "Angiotensin-converting enzyme (ACE)"
+  },
+  "summary": {
+   "ar": "يمنع تكوين angiotensin II ويقلل aldosterone.",
+   "en": "Prevents angiotensin II formation and lowers aldosterone."
+  },
+  "path": [
+   {
+    "ar": "تثبيط ACE",
+    "en": "ACE inhibited",
+    "stop": true
+   },
+   {
+    "ar": "angiotensin II أقل",
+    "en": "Less angiotensin II"
+   },
+   {
+    "ar": "توسع أوعية وaldosterone أقل",
+    "en": "Vasodilation, less aldosterone"
+   },
+   {
+    "ar": "ضغط أقل، والبوتاسيوم قد يرتفع",
+    "en": "Lower pressure; potassium may rise"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-08",
+    "setid": "4aa518e1-d989-1fde-e054-00144ff88e88",
+    "section": "mechanism_of_action",
+    "quote": "Lisinopril inhibits angiotensin-converting enzyme (ACE) in human subjects and animals. ACE is a peptidyl dipeptidase that catalyzes the conversion of angiotensin I to the vasoconstrictor substance, angiotensin II. Angiotensin II also stimulates aldosterone secretion by the adrenal cortex. The beneficial effects of lisinopril in hypertension and heart failure appear to result primarily from suppression of the renin-angiotensin-aldosterone system. Inhibition of ACE results in decreased plasma angiotensin II which leads to decreased vasopressor activity",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4aa518e1-d989-1fde-e054-00144ff88e88"
+   }
+  ]
+ },
+ {
+  "drug": "losartan",
+  "target": {
+   "ar": "مستقبل AT1",
+   "en": "AT1 receptor"
+  },
+  "summary": {
+   "ar": "يحجب ارتباط angiotensin II بمستقبل AT1.",
+   "en": "Blocks angiotensin II at the AT1 receptor."
+  },
+  "path": [
+   {
+    "ar": "angiotensin II موجود",
+    "en": "Angiotensin II is present"
+   },
+   {
+    "ar": "مستقبل AT1 محجوب",
+    "en": "AT1 receptor blocked",
+    "stop": true
+   },
+   {
+    "ar": "لا تضيّق ولا إفراز aldosterone",
+    "en": "No constriction or aldosterone release"
+   },
+   {
+    "ar": "انخفاض الضغط",
+    "en": "Blood pressure falls"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-07",
+    "setid": "35856cd6-3fc7-2c03-e063-6294a90a2f69",
+    "section": "mechanism_of_action",
+    "quote": "Losartan and its principal active metabolite block the vasoconstrictor and aldosterone-secreting effects of angiotensin II by selectively blocking the binding of angiotensin II to the AT 1 receptor found in many tissues, (e.g.,",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35856cd6-3fc7-2c03-e063-6294a90a2f69"
+   }
+  ]
+ },
+ {
+  "drug": "metformin",
+  "target": {
+   "ar": "إنتاج الغلوكوز في الكبد وحساسية الأنسجة للأنسولين",
+   "en": "Hepatic glucose output and insulin sensitivity"
+  },
+  "summary": {
+   "ar": "يقلل إنتاج الكبد للغلوكوز وامتصاصه، ويحسن حساسية الأنسولين دون زيادة إفرازه.",
+   "en": "Lowers hepatic glucose production and absorption and improves insulin sensitivity without raising insulin secretion."
+  },
+  "path": [
+   {
+    "ar": "إنتاج الكبد للغلوكوز ينخفض",
+    "en": "Hepatic glucose output falls"
+   },
+   {
+    "ar": "امتصاص الأمعاء ينخفض",
+    "en": "Intestinal absorption falls"
+   },
+   {
+    "ar": "استهلاك الأنسجة يزداد",
+    "en": "Tissue uptake rises"
+   },
+   {
+    "ar": "سكر الدم ينخفض",
+    "en": "Blood glucose falls"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "0f251f2c-97f3-4048-84f2-81fea03685aa",
+    "section": "mechanism_of_action",
+    "quote": "Metformin decreases hepatic glucose production, decreases intestinal absorption of glucose, and improves insulin sensitivity by increasing peripheral glucose uptake and utilization. With metformin therapy, insulin secretion remains unchanged while fasting insulin levels and day-long plasma insulin response may decrease.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f251f2c-97f3-4048-84f2-81fea03685aa"
+   }
+  ]
+ },
+ {
+  "drug": "omeprazole",
+  "target": {
+   "ar": "مضخة H⁺/K⁺-ATPase في الخلية الجدارية",
+   "en": "Parietal cell H⁺/K⁺-ATPase"
+  },
+  "summary": {
+   "ar": "يوقف الخطوة الأخيرة لإفراز حامض المعدة.",
+   "en": "Blocks the final step of gastric acid secretion."
+  },
+  "path": [
+   {
+    "ar": "وصول الدواء للخلية الجدارية",
+    "en": "Drug reaches the parietal cell"
+   },
+   {
+    "ar": "مضخة البروتون متوقفة",
+    "en": "Proton pump blocked",
+    "stop": true
+   },
+   {
+    "ar": "لا خروج لـ H⁺",
+    "en": "No H⁺ secreted"
+   },
+   {
+    "ar": "حموضة أقل",
+    "en": "Less acid"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "0fb314cb-6291-422c-98ff-24d8449992f6",
+    "section": "mechanism_of_action",
+    "quote": "Omeprazole belongs to a class of antisecretory compounds, the substituted benzimidazoles, that suppress gastric acid secretion by specific inhibition of the H + /K + ATPase enzyme system at the secretory surface of the gastric parietal cell. Because this enzyme system is regarded as the acid (proton) pump within the gastric mucosa, omeprazole has been characterized as a gastric acid-pump inhibitor, in that it blocks",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fb314cb-6291-422c-98ff-24d8449992f6"
+   }
+  ]
+ },
+ {
+  "drug": "albuterol",
+  "target": {
+   "ar": "مستقبل beta-2 في القصبات",
+   "en": "Bronchial beta-2 receptor"
+  },
+  "summary": {
+   "ar": "ينشّط beta-2 فيرتفع cAMP وترتخي عضلات القصبات. اسمه الآخر salbutamol.",
+   "en": "Activates beta-2, raising cAMP and relaxing bronchial muscle. Also called salbutamol."
+  },
+  "path": [
+   {
+    "ar": "تنشيط beta-2",
+    "en": "beta-2 activated"
+   },
+   {
+    "ar": "adenylyl cyclase ثم cAMP يرتفع",
+    "en": "Adenylyl cyclase, then cAMP rises"
+   },
+   {
+    "ar": "ارتخاء العضلة الملساء",
+    "en": "Smooth muscle relaxes"
+   },
+   {
+    "ar": "توسع القصبات",
+    "en": "Bronchodilation"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2025-09-02",
+    "setid": "825975b1-a4a9-78ca-e053-2a91aa0a3948",
+    "section": "mechanism_of_action",
+    "quote": "Activation of beta 2 -adrenergic receptors on airway smooth muscle leads to the activation of adenyl cyclase and to an increase in the intracellular concentration of cyclic-3′,5′-adenosine monophosphate (cyclic AMP). This increase of cyclic AMP leads to the activation of protein kinase A, which inhibits the phosphorylation of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=825975b1-a4a9-78ca-e053-2a91aa0a3948"
+   }
+  ]
+ },
+ {
+  "drug": "clopidogrel",
+  "target": {
+   "ar": "مستقبل P2Y12 على الصفيحات",
+   "en": "Platelet P2Y12 receptor"
+  },
+  "summary": {
+   "ar": "طليعة دواء: مستقلبه النشط يغلق P2Y12 بشكل دائم طوال عمر الصفيحة.",
+   "en": "A prodrug: its active metabolite blocks P2Y12 irreversibly for the platelet's life."
+  },
+  "path": [
+   {
+    "ar": "تنشيط بالكبد عبر CYP2C19",
+    "en": "Activated in the liver by CYP2C19"
+   },
+   {
+    "ar": "P2Y12 مغلق دائماً",
+    "en": "P2Y12 blocked irreversibly",
+    "stop": true
+   },
+   {
+    "ar": "ADP لا ينشّط الصفيحة",
+    "en": "ADP cannot activate the platelet"
+   },
+   {
+    "ar": "تجمع صفيحات أقل",
+    "en": "Less aggregation"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-02-25",
+    "setid": "553b4938-4462-4aeb-e054-00144ff88e88",
+    "section": "mechanism_of_action",
+    "quote": "Clopidogrel is an inhibitor of platelet activation and aggregation through the irreversible binding of its active metabolite to the P2Y 12 class of ADP receptors on platelets.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=553b4938-4462-4aeb-e054-00144ff88e88"
+   }
+  ]
+ },
+ {
+  "drug": "sertraline",
+  "target": {
+   "ar": "ناقل السيروتونين SERT",
+   "en": "Serotonin transporter (SERT)"
+  },
+  "summary": {
+   "ar": "يمنع إعادة امتصاص السيروتونين في المشبك.",
+   "en": "Blocks serotonin reuptake at the synapse."
+  },
+  "path": [
+   {
+    "ar": "إطلاق السيروتونين",
+    "en": "Serotonin released"
+   },
+   {
+    "ar": "إعادة الامتصاص محجوبة",
+    "en": "Reuptake blocked",
+    "stop": true
+   },
+   {
+    "ar": "سيروتونين أكثر في المشبك",
+    "en": "More synaptic serotonin"
+   },
+   {
+    "ar": "تأثير مضاد للاكتئاب خلال أسابيع",
+    "en": "Antidepressant effect over weeks"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "8f5a71b2-2821-46a0-ac65-28d9b2db73ec",
+    "section": "mechanism_of_action",
+    "quote": "Sertraline potentiates serotonergic activity in the central nervous system through inhibition of neuronal reuptake of serotonin (5-HT).",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f5a71b2-2821-46a0-ac65-28d9b2db73ec"
+   }
+  ]
+ },
+ {
+  "drug": "morphine",
+  "target": {
+   "ar": "مستقبل mu الأفيوني",
+   "en": "mu-opioid receptor"
+  },
+  "summary": {
+   "ar": "ناهض كامل لمستقبل mu، يسكّن الألم ويثبط التنفس بحسب الجرعة. الآلية الدقيقة للتسكين غير معروفة حسب النشرة.",
+   "en": "Full mu agonist: analgesia with dose-related respiratory depression. The label states the precise analgesic mechanism is unknown."
+  },
+  "path": [
+   {
+    "ar": "ارتباط بمستقبل mu",
+    "en": "Binds the mu receptor"
+   },
+   {
+    "ar": "انخفاض استثارة العصبون",
+    "en": "Neuronal excitability falls"
+   },
+   {
+    "ar": "إشارة ألم أقل",
+    "en": "Less pain signalling"
+   },
+   {
+    "ar": "تسكين مع خطر تثبيط التنفس",
+    "en": "Analgesia, with respiratory depression risk"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-01",
+    "setid": "9362eca1-2bc9-4f72-8895-0b9179bfeb2b",
+    "section": "mechanism_of_action",
+    "quote": "Morphine is a full opioid agonist and is relatively selective for the mu-opioid receptor, although it can bind to other opioid receptors at higher doses. The principal therapeutic action of morphine is analgesia. Like all full opioid agonists, there is no ceiling effect for analgesia with morphine. Clinically, dosage is titrated to provide adequate analgesia and may be limited by adverse reactions, including respiratory and CNS depression. The precise mechanism of the analgesic action is unknown. However, specific CNS opioid receptors for endogenous",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9362eca1-2bc9-4f72-8895-0b9179bfeb2b"
+   }
+  ]
+ },
+ {
+  "drug": "heparin",
+  "target": {
+   "ar": "Antithrombin III",
+   "en": "Antithrombin III"
+  },
+  "summary": {
+   "ar": "يغيّر شكل antithrombin فيثبط العاملين Xa وIIa.",
+   "en": "Changes antithrombin's shape so it inhibits factors Xa and IIa."
+  },
+  "path": [
+   {
+    "ar": "ارتباط بـ antithrombin III",
+    "en": "Binds antithrombin III"
+   },
+   {
+    "ar": "نشاط antithrombin يتضاعف",
+    "en": "Antithrombin activity surges"
+   },
+   {
+    "ar": "Xa وIIa مثبطان",
+    "en": "Xa and IIa inhibited",
+    "stop": true
+   },
+   {
+    "ar": "لا تكوّن للفبرين",
+    "en": "No fibrin formation"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-04",
+    "setid": "a5fab0b1-c472-489c-ba87-2f8e53356173",
+    "section": "mechanism_of_action",
+    "quote": "Heparin interacts with the naturally occurring plasma protein, Antithrombin III, to induce a conformational change, which markedly enhances the serine protease activity of Antithrombin III, thereby inhibiting the activated coagulation factors involved in the clotting sequence, particularly Xa and IIa. Small amounts of heparin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a5fab0b1-c472-489c-ba87-2f8e53356173"
+   }
+  ]
+ },
+ {
+  "drug": "digoxin",
+  "target": {
+   "ar": "مضخة Na⁺/K⁺-ATPase في القلب",
+   "en": "Cardiac Na⁺/K⁺-ATPase"
+  },
+  "summary": {
+   "ar": "يرفع الكالسيوم داخل خلية القلب فتقوى الانقباضات ويبطؤ التوصيل.",
+   "en": "Raises intracellular calcium: stronger contraction, slower conduction."
+  },
+  "path": [
+   {
+    "ar": "Na⁺/K⁺-ATPase متوقفة",
+    "en": "Na⁺/K⁺-ATPase blocked",
+    "stop": true
+   },
+   {
+    "ar": "Na⁺ داخل الخلية يرتفع",
+    "en": "Intracellular Na⁺ rises"
+   },
+   {
+    "ar": "Ca²⁺ داخل الخلية يرتفع",
+    "en": "Intracellular Ca²⁺ rises"
+   },
+   {
+    "ar": "انقباض أقوى وتوصيل أبطأ",
+    "en": "Stronger beat, slower conduction"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2019-05-08",
+    "setid": "f6c7ca21-1c76-4838-8fb9-e1bec6001d8b",
+    "section": "mechanism_of_action",
+    "quote": "By inhibiting Na-K ATPase, digoxin causes increased availability of intracellular calcium in the myocardium and conduction system, with consequent increased inotropy, increased automaticity, and reduced conduction velocity",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6c7ca21-1c76-4838-8fb9-e1bec6001d8b"
+   }
+  ]
+ },
+ {
+  "drug": "spironolactone",
+  "target": {
+   "ar": "مستقبل aldosterone في النبيب البعيد",
+   "en": "Aldosterone receptor, distal tubule"
+  },
+  "summary": {
+   "ar": "يطرح الصوديوم والماء ويحتفظ بالبوتاسيوم.",
+   "en": "Excretes sodium and water while retaining potassium."
+  },
+  "path": [
+   {
+    "ar": "مستقبل aldosterone محجوب",
+    "en": "Aldosterone receptor blocked",
+    "stop": true
+   },
+   {
+    "ar": "تبادل Na⁺/K⁺ ينخفض",
+    "en": "Na⁺/K⁺ exchange falls"
+   },
+   {
+    "ar": "طرح Na⁺ والماء",
+    "en": "Na⁺ and water lost"
+   },
+   {
+    "ar": "احتباس K⁺",
+    "en": "K⁺ retained"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "b68235bb-0940-4810-bbf4-2a7a0881de68",
+    "section": "mechanism_of_action",
+    "quote": "Spironolactone and its active metabolites are specific pharmacologic antagonists of aldosterone, acting primarily through competitive binding of receptors at the aldosterone-dependent sodium-potassium exchange site in the distal convoluted renal tubule. Spironolactone causes increased amounts of sodium and water to be excreted,",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b68235bb-0940-4810-bbf4-2a7a0881de68"
+   }
+  ]
+ },
+ {
+  "drug": "gabapentin",
+  "target": {
+   "ar": "وحدة α2δ في قنوات الكالسيوم العصبية",
+   "en": "α2δ subunit of neuronal calcium channels"
+  },
+  "summary": {
+   "ar": "يرتبط بوحدة α2δ. النشرة تذكر أن علاقة ذلك بالتأثير العلاجي غير معروفة، ولا يعمل على GABA رغم اسمه.",
+   "en": "Binds α2δ. The label says the link to its therapeutic effect is unknown; despite its name it does not act on GABA."
+  },
+  "path": [
+   {
+    "ar": "ارتباط بوحدة α2δ",
+    "en": "Binds α2δ"
+   },
+   {
+    "ar": "العلاقة بالتأثير غير محسومة",
+    "en": "Link to effect unproven"
+   },
+   {
+    "ar": "تأثير مضاد للاختلاج والألم العصبي",
+    "en": "Antiseizure and neuropathic pain effect"
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-28",
+    "setid": "09736975-2493-4dbc-bbe0-cc56a1fec53f",
+    "section": "mechanism_of_action",
+    "quote": "The precise mechanisms by which gabapentin produces its analgesic and antiepileptic actions are unknown. Gabapentin is structurally related to the neurotransmitter gamma-aminobutyric acid (GABA) but has no effect on GABA binding, uptake, or degradation. In vitro studies have shown that gabapentin binds with high-affinity to the α2δ subunit of voltage-activated calcium channels; however, the relationship of this binding to the therapeutic effects of gabapentin is unknown.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09736975-2493-4dbc-bbe0-cc56a1fec53f"
+   }
+  ]
+ }
+]

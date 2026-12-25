@@ -1,0 +1,206 @@
+[
+ {
+  "id": "sjw",
+  "name": "St. John's wort",
+  "ar": "عشبة القديس يوحنا",
+  "terms": [
+   "St. John's wort",
+   "St John's wort",
+   "St. John’s wort",
+   "St John’s wort",
+   "Hypericum perforatum"
+  ],
+  "ddi": [
+   "st. john's wort"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "grapefruit",
+  "name": "grapefruit",
+  "ar": "كريب فروت",
+  "terms": [
+   "grapefruit",
+   "grapefruit juice"
+  ],
+  "ddi": []
+ },
+ {
+  "id": "ginkgo",
+  "name": "ginkgo",
+  "ar": "الجنكة",
+  "terms": [
+   "ginkgo",
+   "ginkgo biloba"
+  ],
+  "ddi": [
+   "ginkgo biloba"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "garlic",
+  "name": "garlic",
+  "ar": "الثوم (مكمل)",
+  "terms": [
+   "garlic"
+  ],
+  "ddi": [
+   "garlic"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "ginseng",
+  "name": "ginseng",
+  "ar": "الجنسنغ",
+  "terms": [
+   "ginseng"
+  ],
+  "ddi": [
+   "ginseng"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "echinacea",
+  "name": "echinacea",
+  "ar": "القنفذية",
+  "terms": [
+   "echinacea"
+  ],
+  "ddi": [
+   "echinacea"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "licorice",
+  "name": "licorice",
+  "ar": "عرق السوس",
+  "terms": [
+   "licorice"
+  ],
+  "ddi": [
+   "licorice"
+  ],
+  "cls": [
+   "botanical",
+   "botanicals",
+   "herbal",
+   "herbal products",
+   "herbal supplements"
+  ]
+ },
+ {
+  "id": "calcium",
+  "name": "calcium",
+  "ar": "مكملات الكالسيوم",
+  "terms": [
+   "calcium supplements",
+   "calcium carbonate",
+   "calcium-containing",
+   "products containing calcium",
+   "calcium"
+  ],
+  "ddi": [
+   "calcium carbonate",
+   "calcium citrate"
+  ]
+ },
+ {
+  "id": "iron",
+  "name": "iron",
+  "ar": "مكملات الحديد",
+  "terms": [
+   "iron supplements",
+   "iron-containing",
+   "ferrous sulfate",
+   "iron"
+  ],
+  "ddi": [
+   "iron",
+   "ferrous sulfate"
+  ]
+ },
+ {
+  "id": "magnesium",
+  "name": "magnesium",
+  "ar": "مكملات المغنيسيوم",
+  "terms": [
+   "magnesium-containing",
+   "magnesium"
+  ],
+  "ddi": [
+   "magnesium oxide",
+   "magnesium citrate"
+  ]
+ },
+ {
+  "id": "potassium",
+  "name": "potassium supplements",
+  "ar": "مكملات البوتاسيوم",
+  "terms": [
+   "potassium supplements",
+   "potassium-containing salt substitutes",
+   "salt substitutes"
+  ],
+  "ddi": [
+   "potassium chloride",
+   "potassium citrate"
+  ]
+ },
+ {
+  "id": "vitk",
+  "name": "vitamin K",
+  "ar": "فيتامين K",
+  "terms": [
+   "vitamin K"
+  ],
+  "ddi": [
+   "vitamin k1"
+  ]
+ },
+ {
+  "id": "alcohol",
+  "name": "alcohol",
+  "ar": "الكحول",
+  "terms": [
+   "alcohol",
+   "ethanol"
+  ],
+  "ddi": [
+   "ethanol"
+  ]
+ }
+]

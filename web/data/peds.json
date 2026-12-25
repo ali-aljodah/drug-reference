@@ -1,0 +1,1128 @@
+[
+ {
+  "drug": "amoxicillin",
+  "route": "PO",
+  "indication": {
+   "ar": "عدوى خفيفة إلى متوسطة (كل 12 ساعة)",
+   "en": "Mild to moderate infection (q12h)"
+  },
+  "basis": "day",
+  "min": 25,
+  "max": 25,
+  "doses": 2,
+  "minMonths": 3,
+  "maxDose": 500,
+  "maxKg": 40,
+  "conc": [
+   {
+    "mg": 200,
+    "ml": 5
+   },
+   {
+    "mg": 400,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "20 to 45 mg/kg/day in divided doses every 8 to 12 hours. Refer to full",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours Severe 875 mg every 12 hours or 500 mg every 8 hours 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours Lower Respiratory Tract Mild/Moderate or Severe 875 mg every 12 hours or 500 mg every 8",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "The children’s dosage is intended for individuals whose weight is less than 40 kg. Children weighing 40 kg or more should be",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-11-26",
+    "setid": "156ef8e9-b6e4-4512-865f-7139c90c8f9b",
+    "section": "dosage_forms_and_strengths",
+    "quote": "For Oral Suspension: 200 mg/5 mL, 400 mg/5 mL. Each 5 mL of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b"
+   }
+  ]
+ },
+ {
+  "drug": "amoxicillin",
+  "route": "PO",
+  "indication": {
+   "ar": "عدوى شديدة أو الجهاز التنفسي السفلي (كل 12 ساعة)",
+   "en": "Severe or lower respiratory infection (q12h)"
+  },
+  "basis": "day",
+  "min": 45,
+  "max": 45,
+  "doses": 2,
+  "minMonths": 3,
+  "maxDose": 875,
+  "maxKg": 40,
+  "conc": [
+   {
+    "mg": 200,
+    "ml": 5
+   },
+   {
+    "mg": 400,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "20 to 45 mg/kg/day in divided doses every 8 to 12 hours. Refer to full",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "25 mg/kg/day in divided doses every 12 hours or 20 mg/kg/day in divided doses every 8 hours Severe 875 mg every 12 hours or 500 mg every 8 hours 45 mg/kg/day in divided doses every 12 hours or 40 mg/kg/day in divided doses every 8 hours Lower Respiratory Tract Mild/Moderate or Severe 875 mg every 12 hours or 500 mg every 8",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "The children’s dosage is intended for individuals whose weight is less than 40 kg. Children weighing 40 kg or more should be",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-11-26",
+    "setid": "156ef8e9-b6e4-4512-865f-7139c90c8f9b",
+    "section": "dosage_forms_and_strengths",
+    "quote": "For Oral Suspension: 200 mg/5 mL, 400 mg/5 mL. Each 5 mL of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b"
+   }
+  ]
+ },
+ {
+  "drug": "amoxicillin",
+  "route": "PO",
+  "indication": {
+   "ar": "حديثو الولادة والرضع حتى 3 أشهر (الحد الأعلى)",
+   "en": "Neonates and infants up to 3 months (upper dose)"
+  },
+  "basis": "day",
+  "min": 30,
+  "max": 30,
+  "doses": 2,
+  "minMonths": 0,
+  "maxMonths": 3,
+  "conc": [
+   {
+    "mg": 200,
+    "ml": 5
+   },
+   {
+    "mg": 400,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "The upper dose for neonates and infants ≤ 3 months is 30 mg/kg/day divided every 12 hours. (2.2) Dosing for",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   },
+   {
+    "src": "FDA label, 2026-11-26",
+    "setid": "156ef8e9-b6e4-4512-865f-7139c90c8f9b",
+    "section": "dosage_forms_and_strengths",
+    "quote": "For Oral Suspension: 200 mg/5 mL, 400 mg/5 mL. Each 5 mL of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=156ef8e9-b6e4-4512-865f-7139c90c8f9b"
+   }
+  ]
+ },
+ {
+  "drug": "amoxicillin + clavulanate",
+  "route": "PO",
+  "indication": {
+   "ar": "عمر 3 أشهر فأكثر (كل 12 ساعة)",
+   "en": "3 months and older (q12h)"
+  },
+  "basis": "day",
+  "min": 25,
+  "max": 45,
+  "doses": 2,
+  "minMonths": 3,
+  "maxDose": 875,
+  "maxKg": 40,
+  "conc": [
+   {
+    "mg": 200,
+    "ml": 5
+   }
+  ],
+  "note": {
+   "ar": "الجرعة محسوبة على مكوّن amoxicillin.",
+   "en": "Dose is based on the amoxicillin component."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2024-10-01",
+    "setid": "482511ed-4531-45ec-a4eb-c600aeb03325",
+    "section": "dosage_and_administration",
+    "quote": "25 to 45 mg/kg/day every 12 hours or 20 to 40 mg/kg/day every 8 hours, up to the adult",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=482511ed-4531-45ec-a4eb-c600aeb03325"
+   },
+   {
+    "src": "FDA label, 2024-10-01",
+    "setid": "482511ed-4531-45ec-a4eb-c600aeb03325",
+    "section": "dosage_forms_and_strengths",
+    "quote": "Powder for Oral Suspension 200 mg/28.5 mg per 5 mL: White to off-white, orange-raspberry flavored powder for oral suspension (each 5 mL of reconstituted suspension, when reconstituted according to directions on the container",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=482511ed-4531-45ec-a4eb-c600aeb03325"
+   }
+  ]
+ },
+ {
+  "drug": "azithromycin",
+  "route": "PO",
+  "indication": {
+   "ar": "التهاب رئة مكتسب، اليوم الأول",
+   "en": "Community-acquired pneumonia, day 1"
+  },
+  "basis": "dose",
+  "min": 10,
+  "max": 10,
+  "doses": 1,
+  "minMonths": 6,
+  "maxDose": 500,
+  "conc": [
+   {
+    "mg": 100,
+    "ml": 5
+   },
+   {
+    "mg": 200,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "Community-acquired pneumonia (6 months of age and older) 10 mg/kg as a single dose on Day 1 followed by 5 mg/kg once daily on Days 2 through 5.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   },
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "50 and above 12.5 mL; (2½ tsp) 6.25 mL; (1¼ tsp) 37.5 mL 1500 mg * Effectiveness of the 3-day or 1-day",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   }
+  ]
+ },
+ {
+  "drug": "azithromycin",
+  "route": "PO",
+  "indication": {
+   "ar": "التهاب رئة مكتسب، الأيام 2 إلى 5",
+   "en": "Community-acquired pneumonia, days 2 to 5"
+  },
+  "basis": "dose",
+  "min": 5,
+  "max": 5,
+  "doses": 1,
+  "minMonths": 6,
+  "maxDose": 250,
+  "conc": [
+   {
+    "mg": 100,
+    "ml": 5
+   },
+   {
+    "mg": 200,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "Community-acquired pneumonia (6 months of age and older) 10 mg/kg as a single dose on Day 1 followed by 5 mg/kg once daily on Days 2 through 5.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   },
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "50 and above 12.5 mL; (2½ tsp) 6.25 mL; (1¼ tsp) 37.5 mL 1500 mg * Effectiveness of the 3-day or 1-day",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   }
+  ]
+ },
+ {
+  "drug": "azithromycin",
+  "route": "PO",
+  "indication": {
+   "ar": "التهاب البلعوم أو اللوزتين، 5 أيام",
+   "en": "Pharyngitis or tonsillitis, 5 days"
+  },
+  "basis": "dose",
+  "min": 12,
+  "max": 12,
+  "doses": 1,
+  "minMonths": 24,
+  "maxDose": 500,
+  "conc": [
+   {
+    "mg": 200,
+    "ml": 5
+   }
+  ],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "Pharyngitis/tonsillitis (2 years of age and older) 12 mg/kg once daily for 5 days. 2.1",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   },
+   {
+    "src": "FDA label, 2026-12-11",
+    "setid": "333ffe63-aaeb-4dff-b595-1c11209189a6",
+    "section": "dosage_and_administration",
+    "quote": "Dosing Calculated on 12 mg/kg/day for 5 days. Weight 200 mg/5 mL Total mL per Treatment Course Total mg per Treatment Course Kg Day 1 to 5 8 2.5 mL; (½ tsp) 12.5 mL 500 mg 17 5 mL; (1 tsp) 25 mL 1000 mg 25 7.5 mL; (1½ tsp) 37.5 mL 1500 mg 33 10 mL;(2 tsp) 50 mL 2000 mg 40 12.5 mL; (2½ tsp) 62.5 mL",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=333ffe63-aaeb-4dff-b595-1c11209189a6"
+   }
+  ]
+ },
+ {
+  "drug": "cephalexin",
+  "route": "PO",
+  "indication": {
+   "ar": "معظم الالتهابات (كل 6 ساعات)",
+   "en": "Most infections (q6h)"
+  },
+  "basis": "day",
+  "min": 25,
+  "max": 50,
+  "doses": 4,
+  "minMonths": 12,
+  "maxDay": 4000,
+  "conc": [],
+  "note": {
+   "ar": "النشرة تقول «جرعات متساوية»، وكل 6 ساعات هي المذكورة لالتهاب الأذن. 4 g هو حد البالغين.",
+   "en": "The label says equally divided doses; q6h is stated for otitis media. 4 g is the adult limit."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-23",
+    "setid": "a8f14231-5d43-46f7-ba1f-d6de8162d5e7",
+    "section": "dosage_and_administration",
+    "quote": "The recommended total daily dose of oral cephalexin for pediatric patients is 25 to 50 mg/kg given in equally divided doses for 7 to 14 days. In the",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8f14231-5d43-46f7-ba1f-d6de8162d5e7"
+   },
+   {
+    "src": "FDA label, 2026-12-23",
+    "setid": "a8f14231-5d43-46f7-ba1f-d6de8162d5e7",
+    "section": "dosage_and_administration",
+    "quote": "up to 4 grams daily in two to four equally divided doses.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8f14231-5d43-46f7-ba1f-d6de8162d5e7"
+   }
+  ]
+ },
+ {
+  "drug": "cephalexin",
+  "route": "PO",
+  "indication": {
+   "ar": "التهاب الأذن الوسطى (كل 6 ساعات)",
+   "en": "Otitis media (q6h)"
+  },
+  "basis": "day",
+  "min": 75,
+  "max": 100,
+  "doses": 4,
+  "minMonths": 12,
+  "maxDay": 4000,
+  "conc": [],
+  "note": {
+   "ar": "4 g هو حد البالغين في النشرة.",
+   "en": "4 g is the adult limit in the label."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-23",
+    "setid": "a8f14231-5d43-46f7-ba1f-d6de8162d5e7",
+    "section": "dosage_and_administration",
+    "quote": "Otitis media: 75 to 100 mg/kg in equally divided doses every 6 hours ( 2.2 ) All other",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8f14231-5d43-46f7-ba1f-d6de8162d5e7"
+   },
+   {
+    "src": "FDA label, 2026-12-23",
+    "setid": "a8f14231-5d43-46f7-ba1f-d6de8162d5e7",
+    "section": "dosage_and_administration",
+    "quote": "up to 4 grams daily in two to four equally divided doses.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a8f14231-5d43-46f7-ba1f-d6de8162d5e7"
+   }
+  ]
+ },
+ {
+  "drug": "cefdinir",
+  "route": "PO",
+  "indication": {
+   "ar": "الأذن أو الجيوب أو البلعوم أو الجلد (كل 12 ساعة)",
+   "en": "Otitis, sinusitis, pharyngitis or skin (q12h)"
+  },
+  "basis": "dose",
+  "min": 7,
+  "max": 7,
+  "doses": 2,
+  "minMonths": 6,
+  "maxMonths": 155,
+  "maxDay": 600,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-10-03",
+    "setid": "1805cb71-b33c-4b0b-8d01-45d7700ab9f4",
+    "section": "dosage_and_administration",
+    "quote": "the total daily dose for all infections is 14 mg/kg, up to a maximum dose of 600 mg per day.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1805cb71-b33c-4b0b-8d01-45d7700ab9f4"
+   },
+   {
+    "src": "FDA label, 2026-10-03",
+    "setid": "1805cb71-b33c-4b0b-8d01-45d7700ab9f4",
+    "section": "dosage_and_administration",
+    "quote": "Acute Bacterial Otitis Media 7 mg/kg q12h 5 to 10 days or 14 mg/kg q24h 10 days Acute Maxillary Sinusitis 7 mg/kg q12h 10 days or 14 mg/kg q24h 10 days Pharyngitis/Tonsillitis 7 mg/kg q12h 5 to 10 days or 14 mg/kg q24h 10 days Uncomplicated Skin and Skin",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1805cb71-b33c-4b0b-8d01-45d7700ab9f4"
+   }
+  ]
+ },
+ {
+  "drug": "ibuprofen",
+  "route": "PO",
+  "indication": {
+   "ar": "ألم أو حرارة 102.5°F فأكثر (كل 6 إلى 8 ساعات)",
+   "en": "Pain, or fever of 102.5°F or more (q6 to 8h)"
+  },
+  "basis": "dose",
+  "min": 10,
+  "max": 10,
+  "doses": 4,
+  "minMonths": 6,
+  "maxMonths": 24,
+  "conc": [
+   {
+    "mg": 100,
+    "ml": 5
+   }
+  ],
+  "note": {
+   "ar": "4 جرعات هي الحد الأعلى: 40 mg/kg/يوم. لا يُستخدم مع الجفاف.",
+   "en": "Four doses is the ceiling: 40 mg/kg/day. Avoid in dehydration."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-07-15",
+    "setid": "38ebacc3-378f-483e-babc-76119677e7df",
+    "section": "dosage_and_administration",
+    "quote": "The recommended dose is 5 mg/kg if the baseline temperature is less than 102.5 0 F, or 10 mg/kg if the baseline temperature is 102.5 0 F or greater. The duration of fever reduction is generally 6 to 8 hours. The recommended maximum daily dose is 40 mg/kg.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38ebacc3-378f-483e-babc-76119677e7df"
+   },
+   {
+    "src": "FDA label, 2026-07-15",
+    "setid": "38ebacc3-378f-483e-babc-76119677e7df",
+    "section": "dosage_and_administration",
+    "quote": "in children 6 months up to 2 years of age, the recommended dosage is 10 mg/kg, every 6 to 8 hours. The recommended maximum daily dose is 40 mg/kg. Doses should be given",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38ebacc3-378f-483e-babc-76119677e7df"
+   },
+   {
+    "src": "FDA label, 2026-07-15",
+    "setid": "38ebacc3-378f-483e-babc-76119677e7df",
+    "section": "how_supplied",
+    "quote": "Ibuprofen Oral Suspension, USP 100 mg/5 mL Pale",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=38ebacc3-378f-483e-babc-76119677e7df"
+   }
+  ]
+ },
+ {
+  "drug": "metronidazole",
+  "route": "PO",
+  "indication": {
+   "ar": "داء الأميبات، 10 أيام",
+   "en": "Amebiasis, 10 days"
+  },
+  "basis": "day",
+  "min": 35,
+  "max": 50,
+  "doses": 3,
+  "maxDose": 750,
+  "maxDay": 2250,
+  "conc": [
+   {
+    "mg": 500,
+    "ml": 5
+   }
+  ],
+  "note": {
+   "ar": "تركيز هذه النشرة 500 mg/5 mL. الشراب المتوفر محلياً قد يختلف؛ أدخل تركيز علبتك.",
+   "en": "This label is 500 mg/5 mL. Local suspensions may differ; enter your bottle's strength."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2024-12-30",
+    "setid": "23927a8b-1641-4104-aa85-d7b7bf4ebb9d",
+    "section": "dosage_and_administration",
+    "quote": "35 mg/kg/24 hours to 50 mg/kg/24 hours, divided into three doses, to a maximum dose of 2,250 mg/24 hours (maximum dose 750 mg/dose or 7.5 mL/dose),orally for 10 days. (",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23927a8b-1641-4104-aa85-d7b7bf4ebb9d"
+   },
+   {
+    "src": "FDA label, 2024-12-30",
+    "setid": "23927a8b-1641-4104-aa85-d7b7bf4ebb9d",
+    "section": "dosage_forms_and_strengths",
+    "quote": "Oral Suspension: 500 mg/5 mL white to",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23927a8b-1641-4104-aa85-d7b7bf4ebb9d"
+   }
+  ]
+ },
+ {
+  "drug": "fluconazole",
+  "route": "PO",
+  "indication": {
+   "ar": "داء المبيضات المريئي، اليوم الأول",
+   "en": "Esophageal candidiasis, day 1"
+  },
+  "basis": "dose",
+  "min": 6,
+  "max": 6,
+  "doses": 1,
+  "minMonths": 6,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-16",
+    "setid": "62bd55be-3b18-6c15-e063-6394a90a0cd6",
+    "section": "dosage_and_administration",
+    "quote": "Esophageal candidiasis: For the treatment of esophageal candidiasis, the recommended dosage of fluconazole in pediatric patients 6 months and older is 6 mg/kg on the first day, followed by 3 mg/kg once daily. Doses up to 12 mg/kg/day may be used, based on",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62bd55be-3b18-6c15-e063-6394a90a0cd6"
+   }
+  ]
+ },
+ {
+  "drug": "fluconazole",
+  "route": "PO",
+  "indication": {
+   "ar": "داء المبيضات المريئي، بعد اليوم الأول",
+   "en": "Esophageal candidiasis, after day 1"
+  },
+  "basis": "dose",
+  "min": 3,
+  "max": 3,
+  "doses": 1,
+  "minMonths": 6,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-16",
+    "setid": "62bd55be-3b18-6c15-e063-6394a90a0cd6",
+    "section": "dosage_and_administration",
+    "quote": "Esophageal candidiasis: For the treatment of esophageal candidiasis, the recommended dosage of fluconazole in pediatric patients 6 months and older is 6 mg/kg on the first day, followed by 3 mg/kg once daily. Doses up to 12 mg/kg/day may be used, based on",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62bd55be-3b18-6c15-e063-6394a90a0cd6"
+   }
+  ]
+ },
+ {
+  "drug": "sulfamethoxazole + trimethoprim",
+  "route": "PO",
+  "indication": {
+   "ar": "التهاب المسالك البولية أو الأذن الوسطى، 10 أيام",
+   "en": "Urinary tract infection or otitis media, 10 days"
+  },
+  "basis": "day",
+  "min": 8,
+  "max": 8,
+  "doses": 2,
+  "minMonths": 2,
+  "maxDose": 160,
+  "conc": [],
+  "note": {
+   "ar": "الجرعة محسوبة على مكوّن trimethoprim.",
+   "en": "Dose is based on the trimethoprim component."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "dosage_and_administration",
+    "quote": "40 mg/kg sulfamethoxazole and 8 mg/kg trimethoprim per 24 hours, given in two divided doses every 12 hours for 10 days. An",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   },
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "dosage_and_administration",
+    "quote": "Children 2 months of age or older: Weight Dose–every 12 hours lb kg Tablets 22 10 – 44 20 1 66 30 1½ 88 40 2 or 1 DS tablet For Patients with",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   },
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "contraindications",
+    "quote": "pediatric patients less than 2 months of age",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   }
+  ]
+ },
+ {
+  "drug": "prednisolone",
+  "route": "PO",
+  "indication": {
+   "ar": "نوبة ربو (كورس قصير)",
+   "en": "Asthma exacerbation (short course)"
+  },
+  "basis": "day",
+  "min": 1,
+  "max": 2,
+  "doses": 1,
+  "maxDay": 60,
+  "conc": [],
+  "note": {
+   "ar": "60 mg هو أعلى جرعة ابتدائية معتادة في النشرة.",
+   "en": "60 mg is the top of the usual initial range in the label."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-06-03",
+    "setid": "1e379543-c4cf-4e72-953b-db15b7f0c2a1",
+    "section": "dosage_and_administration",
+    "quote": "1-2 mg/kg/day in single or divided doses. It is further recommended that short course, or \"burst\" therapy, be continued until a child achieves a peak expiratory flow rate of 80% of his or her personal best or symptoms resolve.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1"
+   },
+   {
+    "src": "FDA label, 2025-06-03",
+    "setid": "1e379543-c4cf-4e72-953b-db15b7f0c2a1",
+    "section": "dosage_and_administration",
+    "quote": "may vary from 10 to 60 mg (prednisolone base) per day, depending on the specific disease entity being treated. In situations of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1"
+   }
+  ]
+ },
+ {
+  "drug": "ceftriaxone",
+  "route": "IV/IM",
+  "indication": {
+   "ar": "عدوى الجلد (مرة يومياً)",
+   "en": "Skin infection (once daily)"
+  },
+  "basis": "day",
+  "min": 50,
+  "max": 75,
+  "doses": 1,
+  "minMonths": 1,
+  "maxDay": 2000,
+  "conc": [],
+  "note": {
+   "ar": "ممنوع في الخدّج وحديثي الولادة مع يرقان أو كالسيوم وريدي.",
+   "en": "Contraindicated in premature neonates, and in neonates with jaundice or IV calcium."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "For the treatment of skin and skin structure infections, the recommended total daily dose is 50 to 75 mg/kg given once a day (or in equally divided doses twice a day). The total daily dose should not exceed 2 grams. For the treatment of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   },
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "Hyperbilirubinemic neonates, especially prematures, should not be treated with ceftriaxone for injection. Ceftriaxone is contraindicated in premature neonates (see CONTRAINDICATIONS ). Ceftriaxone is",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   }
+  ]
+ },
+ {
+  "drug": "ceftriaxone",
+  "route": "IV/IM",
+  "indication": {
+   "ar": "عدوى خطيرة عدا السحايا (كل 12 ساعة)",
+   "en": "Serious infection other than meningitis (q12h)"
+  },
+  "basis": "day",
+  "min": 50,
+  "max": 75,
+  "doses": 2,
+  "minMonths": 1,
+  "maxDay": 2000,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "For the treatment of serious miscellaneous infections other than meningitis, the recommended total daily dose is 50 to 75 mg/kg, given in divided doses every 12 hours. The total daily dose should not exceed 2 grams. In the",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   }
+  ]
+ },
+ {
+  "drug": "ceftriaxone",
+  "route": "IV/IM",
+  "indication": {
+   "ar": "التهاب السحايا (كل 12 ساعة)",
+   "en": "Meningitis (q12h)"
+  },
+  "basis": "day",
+  "min": 100,
+  "max": 100,
+  "doses": 2,
+  "minMonths": 1,
+  "maxDay": 4000,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "it is recommended that the initial therapeutic dose be 100 mg/kg (not to exceed 4 grams). Thereafter, a total daily dose of 100 mg/kg/day (not to exceed 4 grams daily) is recommended. The daily dose may be administered once a day (or in equally divided doses every 12 hours). The usual duration of therapy is 7 to 14",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   }
+  ]
+ },
+ {
+  "drug": "cefotaxime",
+  "route": "IV/IM",
+  "indication": {
+   "ar": "عمر شهر إلى 12 سنة ووزن أقل من 50 kg (كل 6 ساعات)",
+   "en": "1 month to 12 years, under 50 kg (q6h)"
+  },
+  "basis": "day",
+  "min": 50,
+  "max": 180,
+  "doses": 4,
+  "minMonths": 1,
+  "maxMonths": 144,
+  "maxDay": 12000,
+  "maxKg": 50,
+  "conc": [],
+  "note": {
+   "ar": "الجرعات الأعلى للحالات الأشد ومنها السحايا. تُقسم على 4 إلى 6 جرعات.",
+   "en": "Higher doses are for more severe infection, including meningitis. Divide into 4 to 6 doses."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2024-04-11",
+    "setid": "ed23b6bc-32c7-4c50-a53d-313ae78e5623",
+    "section": "dosage_and_administration",
+    "quote": "Infants and Children (1 month to 12 years): For body weights less than 50 kg, the recommended daily dose is 50 to 180 mg/kg IM or IV body weight divided into four to six equal doses. The higher dosages should be used for more severe or serious infections, including meningitis. For body",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed23b6bc-32c7-4c50-a53d-313ae78e5623"
+   },
+   {
+    "src": "FDA label, 2024-04-11",
+    "setid": "ed23b6bc-32c7-4c50-a53d-313ae78e5623",
+    "section": "dosage_and_administration",
+    "quote": "The maximum daily dosage should not exceed 12 grams.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed23b6bc-32c7-4c50-a53d-313ae78e5623"
+   }
+  ]
+ },
+ {
+  "drug": "ceftazidime",
+  "route": "IV",
+  "indication": {
+   "ar": "عمر شهر إلى 12 سنة (كل 8 ساعات)",
+   "en": "1 month to 12 years (q8h)"
+  },
+  "basis": "dose",
+  "min": 30,
+  "max": 50,
+  "doses": 3,
+  "minMonths": 1,
+  "maxMonths": 144,
+  "maxDay": 6000,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-08-03",
+    "setid": "112c5457-8d71-49f5-b531-9761d7d38c93",
+    "section": "dosage_and_administration",
+    "quote": "Infants and children (1 month to 12 years) 30 to 50 mg/kg intravenous to a maximum of 6 grams per day** every 8 hours Impaired",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93"
+   }
+  ]
+ },
+ {
+  "drug": "gentamicin",
+  "route": "IV",
+  "indication": {
+   "ar": "الأطفال (كل 8 ساعات)",
+   "en": "Children (q8h)"
+  },
+  "basis": "dose",
+  "min": 2,
+  "max": 2.5,
+  "doses": 3,
+  "minMonths": 24,
+  "conc": [],
+  "note": {
+   "ar": "للكلى السليمة فقط. راقب مستوى الدواء ووظيفة الكلى والسمع.",
+   "en": "Normal renal function only. Monitor levels, renal function and hearing."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-01-26",
+    "setid": "449c9a41-d61e-49fd-b5e3-d76f74b92acf",
+    "section": "dosage_and_administration",
+    "quote": "Children : 6 to 7.5 mg/kg/day (2 to 2.5 mg/kg administered every eight hours). Infants",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=449c9a41-d61e-49fd-b5e3-d76f74b92acf"
+   },
+   {
+    "src": "FDA label, 2023-01-26",
+    "setid": "449c9a41-d61e-49fd-b5e3-d76f74b92acf",
+    "section": "dosage_and_administration",
+    "quote": "It is desirable to measure both peak and trough serum concentrations of gentamicin to determine the adequacy and safety of the dosage. When",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=449c9a41-d61e-49fd-b5e3-d76f74b92acf"
+   }
+  ]
+ },
+ {
+  "drug": "gentamicin",
+  "route": "IV",
+  "indication": {
+   "ar": "الرضع وحديثو الولادة فوق أسبوع (كل 8 ساعات)",
+   "en": "Infants, and neonates over 1 week (q8h)"
+  },
+  "basis": "dose",
+  "min": 2.5,
+  "max": 2.5,
+  "doses": 3,
+  "minMonths": 0.25,
+  "maxMonths": 24,
+  "conc": [],
+  "note": {
+   "ar": "راقب مستوى الدواء ووظيفة الكلى.",
+   "en": "Monitor levels and renal function."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-01-26",
+    "setid": "449c9a41-d61e-49fd-b5e3-d76f74b92acf",
+    "section": "dosage_and_administration",
+    "quote": "Infants and Neonates : 7.5 mg/kg/day (2.5 mg/kg administered every eight hours). Premature or Full-Term Neonates One Week of Age or Less : 5 mg/kg/day (2.5 mg/kg administered every 12 hours). NOTE: For further",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=449c9a41-d61e-49fd-b5e3-d76f74b92acf"
+   }
+  ]
+ },
+ {
+  "drug": "ampicillin",
+  "route": "IV/IM",
+  "indication": {
+   "ar": "الجهاز التنفسي أو الأنسجة الرخوة، أقل من 40 kg (كل 6 ساعات)",
+   "en": "Respiratory or soft tissue, under 40 kg (q6h)"
+  },
+  "basis": "day",
+  "min": 25,
+  "max": 50,
+  "doses": 4,
+  "minMonths": 1,
+  "maxKg": 40,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-22",
+    "setid": "12b6ac82-ca74-4f88-99ea-ae4a1c419b70",
+    "section": "dosage_and_administration",
+    "quote": "Infections of the respiratory tract and soft tissues. Patients weighing 40 kg (88 lbs) or more: 250 to 500 mg every 6 hours. Patients weighing less than 40 kg (88 lbs): 25 to 50 mg/kg/day in equally divided doses at 6- to 8-hour intervals. Infections of the",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12b6ac82-ca74-4f88-99ea-ae4a1c419b70"
+   }
+  ]
+ },
+ {
+  "drug": "ampicillin",
+  "route": "IV",
+  "indication": {
+   "ar": "التهاب السحايا (كل 4 ساعات)",
+   "en": "Meningitis (q4h)"
+  },
+  "basis": "day",
+  "min": 150,
+  "max": 200,
+  "doses": 6,
+  "minMonths": 1,
+  "maxKg": 40,
+  "conc": [],
+  "note": {
+   "ar": "النشرة: كل 3 إلى 4 ساعات. لا تذكر حداً أقصى للوزن الكبير.",
+   "en": "Label: every 3 to 4 hours. It states no ceiling for heavier patients."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-22",
+    "setid": "12b6ac82-ca74-4f88-99ea-ae4a1c419b70",
+    "section": "dosage_and_administration",
+    "quote": "Bacterial Meningitis. Adults and children: 150 to 200 mg/kg/day in equally divided doses every 3 to 4 hours. (Treatment may be",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12b6ac82-ca74-4f88-99ea-ae4a1c419b70"
+   }
+  ]
+ },
+ {
+  "drug": "vancomycin",
+  "route": "IV",
+  "indication": {
+   "ar": "عمر شهر فأكثر (كل 6 ساعات)",
+   "en": "1 month and older (q6h)"
+  },
+  "basis": "dose",
+  "min": 10,
+  "max": 10,
+  "doses": 4,
+  "minMonths": 1,
+  "maxKg": 50,
+  "conc": [],
+  "note": {
+   "ar": "تسريب خلال 60 دقيقة على الأقل مع مراقبة المستوى.",
+   "en": "Infuse over at least 60 minutes and monitor levels."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "The usual intravenous dosage of vancomycin is 10 mg/kg per dose given every 6 hours. Each dose should be administered over a period of at least 60 minutes. Close monitoring of serum concentrations of vancomycin may be warranted in these patients. 2.4 Dosage in Patients with",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "drug": "meropenem",
+  "route": "IV",
+  "indication": {
+   "ar": "عدوى داخل البطن (كل 8 ساعات)",
+   "en": "Intra-abdominal infection (q8h)"
+  },
+  "basis": "dose",
+  "min": 20,
+  "max": 20,
+  "doses": 3,
+  "minMonths": 3,
+  "maxDose": 1000,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2025-08-05",
+    "setid": "3b952a55-6ef7-45c8-be21-16eefe37ec2e",
+    "section": "dosage_and_administration",
+    "quote": "Complicated skin and skin structure 20 mg/kg (or 1 gram for pediatric patients weighing over 50 kg) every 8 hours is recommended when treating complicated skin and skin structure infections caused by P. aeruginosa (2.3). 10 500 mg Every 8 hours Intra-abdominal 20 1 gram Every 8 hours Meningitis 40 2 grams Every 8 hours - Intravenous infusion is to be given over approximately",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b952a55-6ef7-45c8-be21-16eefe37ec2e"
+   },
+   {
+    "src": "FDA label, 2025-08-05",
+    "setid": "3b952a55-6ef7-45c8-be21-16eefe37ec2e",
+    "section": "dosage_and_administration",
+    "quote": "Pediatric patients 3 months of age and older. ( 2.3 )",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b952a55-6ef7-45c8-be21-16eefe37ec2e"
+   }
+  ]
+ },
+ {
+  "drug": "meropenem",
+  "route": "IV",
+  "indication": {
+   "ar": "التهاب السحايا (كل 8 ساعات)",
+   "en": "Meningitis (q8h)"
+  },
+  "basis": "dose",
+  "min": 40,
+  "max": 40,
+  "doses": 3,
+  "minMonths": 3,
+  "maxDose": 2000,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2025-08-05",
+    "setid": "3b952a55-6ef7-45c8-be21-16eefe37ec2e",
+    "section": "dosage_and_administration",
+    "quote": "Complicated skin and skin structure 20 mg/kg (or 1 gram for pediatric patients weighing over 50 kg) every 8 hours is recommended when treating complicated skin and skin structure infections caused by P. aeruginosa (2.3). 10 500 mg Every 8 hours Intra-abdominal 20 1 gram Every 8 hours Meningitis 40 2 grams Every 8 hours - Intravenous infusion is to be given over approximately",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b952a55-6ef7-45c8-be21-16eefe37ec2e"
+   },
+   {
+    "src": "FDA label, 2025-08-05",
+    "setid": "3b952a55-6ef7-45c8-be21-16eefe37ec2e",
+    "section": "dosage_and_administration",
+    "quote": "Pediatric patients 3 months of age and older. ( 2.3 )",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b952a55-6ef7-45c8-be21-16eefe37ec2e"
+   }
+  ]
+ },
+ {
+  "drug": "acyclovir",
+  "route": "IV",
+  "indication": {
+   "ar": "التهاب الدماغ بالهربس، 3 أشهر إلى 12 سنة (كل 8 ساعات)",
+   "en": "Herpes encephalitis, 3 months to 12 years (q8h)"
+  },
+  "basis": "dose",
+  "min": 20,
+  "max": 20,
+  "doses": 3,
+  "minMonths": 3,
+  "maxMonths": 144,
+  "conc": [],
+  "note": {
+   "ar": "تسريب خلال ساعة مع إرواء جيد لحماية الكلى.",
+   "en": "Infuse over 1 hour with good hydration to protect the kidneys."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-07-18",
+    "setid": "23a7cf9e-f21b-06c2-e063-6394a90aa623",
+    "section": "dosage_and_administration",
+    "quote": "Pediatrics (3 months to 12 years of age) 20 mg/kg infused at a constant rate over 1 hour, every 8 hours for 10 days . Neonatal Herpes Simplex Virus",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23a7cf9e-f21b-06c2-e063-6394a90aa623"
+   }
+  ]
+ },
+ {
+  "drug": "acetaminophen",
+  "route": "IV",
+  "indication": {
+   "ar": "عمر 2 إلى 12 سنة (كل 6 ساعات)",
+   "en": "2 to 12 years (q6h)"
+  },
+  "basis": "dose",
+  "min": 15,
+  "max": 15,
+  "doses": 4,
+  "minMonths": 24,
+  "maxMonths": 155,
+  "maxDose": 750,
+  "maxKg": 50,
+  "conc": [
+   {
+    "mg": 1000,
+    "ml": 100
+   }
+  ],
+  "note": {
+   "ar": "احسب كل المصادر الأخرى للباراسيتامول ضمن 75 mg/kg/يوم.",
+   "en": "Count all other acetaminophen sources within 75 mg/kg/day."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-21",
+    "setid": "8481d9f3-d2a5-457f-b92c-99445d063c8f",
+    "section": "dosage_and_administration",
+    "quote": "Children 2 to 12 years of age: 15 mg/kg every 6 hours or 12.5 mg/kg every 4 hours to a maximum of 75 mg/kg per day. Minimum dosing interval of 4",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8481d9f3-d2a5-457f-b92c-99445d063c8f"
+   },
+   {
+    "src": "FDA label, 2026-09-21",
+    "setid": "8481d9f3-d2a5-457f-b92c-99445d063c8f",
+    "section": "dosage_forms_and_strengths",
+    "quote": "Each 100 mL bag contains 1000 mg acetaminophen (10 mg/mL).",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8481d9f3-d2a5-457f-b92c-99445d063c8f"
+   }
+  ]
+ },
+ {
+  "drug": "acetaminophen",
+  "route": "IV",
+  "indication": {
+   "ar": "عمر 29 يوماً إلى سنتين (كل 6 ساعات)",
+   "en": "29 days to 2 years (q6h)"
+  },
+  "basis": "dose",
+  "min": 15,
+  "max": 15,
+  "doses": 4,
+  "minMonths": 1,
+  "maxMonths": 24,
+  "conc": [
+   {
+    "mg": 1000,
+    "ml": 100
+   }
+  ],
+  "note": {
+   "ar": "الحد الأقصى 60 mg/kg/يوم من كل المصادر.",
+   "en": "Maximum 60 mg/kg/day from all sources."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-21",
+    "setid": "8481d9f3-d2a5-457f-b92c-99445d063c8f",
+    "section": "dosage_and_administration",
+    "quote": "Infants (29 days to 2 years of age): 15 mg/kg every 6 hours to a maximum of 60 mg/kg per day. Minimum dosing interval of 6",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8481d9f3-d2a5-457f-b92c-99445d063c8f"
+   },
+   {
+    "src": "FDA label, 2026-09-21",
+    "setid": "8481d9f3-d2a5-457f-b92c-99445d063c8f",
+    "section": "dosage_forms_and_strengths",
+    "quote": "Each 100 mL bag contains 1000 mg acetaminophen (10 mg/mL).",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8481d9f3-d2a5-457f-b92c-99445d063c8f"
+   }
+  ]
+ },
+ {
+  "drug": "ondansetron",
+  "route": "IV",
+  "indication": {
+   "ar": "غثيان العلاج الكيميائي (3 جرعات)",
+   "en": "Chemotherapy-induced nausea (3 doses)"
+  },
+  "basis": "dose",
+  "min": 0.15,
+  "max": 0.15,
+  "doses": 3,
+  "minMonths": 6,
+  "maxDose": 16,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2025-10-29",
+    "setid": "35e0d160-813f-41d7-a382-d2cab6485d9c",
+    "section": "dosage_and_administration",
+    "quote": "6 months of age and older: The recommended dosage is 0.15 mg/kg per dose for 3 doses (maximum of 16 mg per dose), infused intravenously over 15 minutes. Administer the first dose 30 minutes before the start of chemotherapy and subsequent doses 4 and 8 hours after the first dose.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e0d160-813f-41d7-a382-d2cab6485d9c"
+   }
+  ]
+ },
+ {
+  "drug": "ondansetron",
+  "route": "IV",
+  "indication": {
+   "ar": "غثيان ما بعد العملية (جرعة واحدة، حتى 40 kg)",
+   "en": "Postoperative nausea (single dose, up to 40 kg)"
+  },
+  "basis": "dose",
+  "min": 0.1,
+  "max": 0.1,
+  "doses": 1,
+  "minMonths": 1,
+  "maxMonths": 155,
+  "maxDose": 4,
+  "conc": [],
+  "ev": [
+   {
+    "src": "FDA label, 2025-10-29",
+    "setid": "35e0d160-813f-41d7-a382-d2cab6485d9c",
+    "section": "dosage_and_administration",
+    "quote": "Pediatric patients 1 month to 12 years and more than 40 kg 4 mg Infuse intravenously over at least 30 seconds and preferably longer (over 2 to 5 minutes). Pediatric patients 1 month to 12 years and 40 kg or less 0.1 mg/kg Infuse intravenously over at least 30 seconds",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e0d160-813f-41d7-a382-d2cab6485d9c"
+   }
+  ]
+ }
+]

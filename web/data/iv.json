@@ -1,0 +1,851 @@
+[
+ {
+  "a": "ceftriaxone",
+  "b": "LR",
+  "result": "no",
+  "note": {
+   "ar": "المحلول يحتوي كالسيوم ويترسب معه.",
+   "en": "The fluid contains calcium and can precipitate."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "Do not use diluents containing calcium, such as Ringer’s solution or Hartmann’s solution, to reconstitute ceftriaxone vials or to further dilute a reconstituted vial for IV administration because a precipitate can form.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   }
+  ]
+ },
+ {
+  "a": "ceftriaxone",
+  "b": "calcium gluconate",
+  "result": "no",
+  "note": {
+   "ar": "لا يُخلطان ولا يُعطيان معاً عبر Y-site في أي عمر. ممنوع معاً لحديثي الولادة.",
+   "en": "Never mix or give together by Y-site at any age. Contraindicated together in neonates."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-08",
+    "setid": "d6db3a1c-ed02-48fc-9134-ea1d58acf42e",
+    "section": "dosage_and_administration",
+    "quote": "Do not mix Calcium Gluconate Injection with ceftriaxone. Concurrent use of intravenous ceftriaxone and Calcium Gluconate Injection can lead to the formation of ceftriaxone-calcium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6db3a1c-ed02-48fc-9134-ea1d58acf42e"
+   },
+   {
+    "src": "FDA label, 2026-09-08",
+    "setid": "d6db3a1c-ed02-48fc-9134-ea1d58acf42e",
+    "section": "dosage_and_administration",
+    "quote": "Ceftriaxone must not be administered simultaneously with intravenous calcium-containing solutions via a Y-site in any age group",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6db3a1c-ed02-48fc-9134-ea1d58acf42e"
+   }
+  ]
+ },
+ {
+  "a": "ceftriaxone",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "vancomycin غير متوافق مع البيتالاكتام. اغسل الخط بينهما.",
+   "en": "Vancomycin is incompatible with beta-lactams. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "ceftazidime",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "خلط vancomycin مع البيتالاكتام غير متوافق فيزيائياً. اغسل الخط بينهما.",
+   "en": "Mixing vancomycin with beta-lactams is physically incompatible. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "meropenem",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "خلط vancomycin مع البيتالاكتام غير متوافق فيزيائياً. اغسل الخط بينهما.",
+   "en": "Mixing vancomycin with beta-lactams is physically incompatible. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "ampicillin",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "خلط vancomycin مع البيتالاكتام غير متوافق فيزيائياً. اغسل الخط بينهما.",
+   "en": "Mixing vancomycin with beta-lactams is physically incompatible. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "piperacillin",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "خلط vancomycin مع البيتالاكتام غير متوافق فيزيائياً. اغسل الخط بينهما.",
+   "en": "Mixing vancomycin with beta-lactams is physically incompatible. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "cefotaxime",
+  "b": "vancomycin",
+  "result": "no",
+  "note": {
+   "ar": "خلط vancomycin مع البيتالاكتام غير متوافق فيزيائياً. اغسل الخط بينهما.",
+   "en": "Mixing vancomycin with beta-lactams is physically incompatible. Flush the line between them."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2023-03-23",
+    "setid": "60bee69b-be70-412c-9e83-a24a0a8a5e7b",
+    "section": "dosage_and_administration",
+    "quote": "Mixtures of solutions of vancomycin and beta-lactam antibacterial drugs have been shown to be physically incompatible. The likelihood of precipitation increases with higher concentrations of vancomycin. It is recommended to adequately flush the intravenous lines between the administration of these antibacterial drugs.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60bee69b-be70-412c-9e83-a24a0a8a5e7b"
+   }
+  ]
+ },
+ {
+  "a": "ceftriaxone",
+  "b": "metronidazole",
+  "result": "cond",
+  "note": {
+   "ar": "متوافق بتراكيز محددة وفي NS أو D5W فقط، 24 ساعة بحرارة الغرفة. لا يُبرَّد.",
+   "en": "Compatible only at stated concentrations in NS or D5W, 24 h at room temperature. Do not refrigerate."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "36c07ebf-b091-483e-b2c4-f0fc0c2b4186",
+    "section": "dosage_and_administration",
+    "quote": "Ceftriaxone has been shown to be compatible with Flagyl® IV (metronidazole hydrochloride). The concentration should not exceed 5 to 7.5 mg/mL metronidazole hydrochloride with ceftriaxone 10 mg/mL as an admixture. The admixture is stable for 24 hours at room temperature only in 0.9% sodium chloride injection or 5% dextrose in",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+   }
+  ]
+ },
+ {
+  "a": "phenytoin",
+  "b": "D5W",
+  "result": "no",
+  "note": {
+   "ar": "يترسب في الدكستروز.",
+   "en": "Precipitates in dextrose."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-11-07",
+    "setid": "43060ca9-58a7-3371-e063-6294a90a5799",
+    "section": "dosage_and_administration",
+    "quote": "The addition of parenteral Phenytoin Sodium Injection to dextrose and dextrose-containing solutions should be avoided due to lack of solubility and resultant precipitation. Treatment with",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=43060ca9-58a7-3371-e063-6294a90a5799"
+   }
+  ]
+ },
+ {
+  "a": "amphotericin b",
+  "b": "NS",
+  "result": "no",
+  "note": {
+   "ar": "الليبوزومي: لا يُحل ولا يُخفف بالملح. اغسل الخط بـ D5W.",
+   "en": "Liposomal: do not reconstitute or dilute with saline. Flush the line with D5W."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-06-06",
+    "setid": "a96a734f-d1c4-4d42-93c2-7c336da7f7b9",
+    "section": "dosage_and_administration",
+    "quote": "DO NOT RECONSTITUTE WITH SALINE OR ADD SALINE TO THE RECONSTITUTED CONCENTRATION, OR MIX WITH OTHER DRUGS. The use of any solution other than those recommended, or the presence of a bacteriostatic agent in the solution, may cause precipitation of amphotericin B liposome for injection. 2. Immediately after",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a96a734f-d1c4-4d42-93c2-7c336da7f7b9"
+   }
+  ]
+ },
+ {
+  "a": "amphotericin b",
+  "b": "D5W",
+  "result": "ok",
+  "note": {
+   "ar": "الليبوزومي: اغسل الخط بـ D5W قبل التسريب، ولا تخلطه مع أدوية أخرى.",
+   "en": "Liposomal: flush the line with D5W before infusion; do not mix with other drugs."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-06-06",
+    "setid": "a96a734f-d1c4-4d42-93c2-7c336da7f7b9",
+    "section": "dosage_and_administration",
+    "quote": "An existing intravenous line must be flushed with 5% Dextrose Injection prior to infusion of amphotericin B liposome for injection. If this is not feasible, amphotericin B liposome for injection must be",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a96a734f-d1c4-4d42-93c2-7c336da7f7b9"
+   }
+  ]
+ },
+ {
+  "a": "pantoprazole",
+  "b": "NS",
+  "result": "ok",
+  "note": {
+   "ar": "متوافق عبر Y-site.",
+   "en": "Compatible by Y-site."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-06",
+    "setid": "3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b",
+    "section": "dosage_and_administration",
+    "quote": "When administering through a Y-site, PROTONIX I.V. is compatible with the following solutions: o 5% Dextrose Injection o 0.9% Sodium Chloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b"
+   }
+  ]
+ },
+ {
+  "a": "ondansetron",
+  "b": "NS",
+  "result": "ok",
+  "note": {
+   "ar": "ثابت 48 ساعة بحرارة الغرفة، والنشرة توصي بعدم تجاوز 24 ساعة بعد التخفيف.",
+   "en": "Stable 48 h at room temperature; the label advises use within 24 h of dilution."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-10-29",
+    "setid": "35e0d160-813f-41d7-a382-d2cab6485d9c",
+    "section": "dosage_and_administration",
+    "quote": "Ondansetron Injection is compatible and stable at room temperature under normal lighting conditions for 48 hours after dilution with the following intravenous fluids: 0.9% Sodium Chloride Injection, 5%",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e0d160-813f-41d7-a382-d2cab6485d9c"
+   }
+  ]
+ },
+ {
+  "a": "pantoprazole",
+  "b": "D5W",
+  "result": "ok",
+  "note": {
+   "ar": "متوافق عبر Y-site.",
+   "en": "Compatible by Y-site."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-06",
+    "setid": "3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b",
+    "section": "dosage_and_administration",
+    "quote": "When administering through a Y-site, PROTONIX I.V. is compatible with the following solutions: o 5% Dextrose Injection o 0.9% Sodium Chloride",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b"
+   }
+  ]
+ },
+ {
+  "a": "ondansetron",
+  "b": "D5W",
+  "result": "ok",
+  "note": {
+   "ar": "ثابت 48 ساعة بحرارة الغرفة، والنشرة توصي بعدم تجاوز 24 ساعة بعد التخفيف.",
+   "en": "Stable 48 h at room temperature; the label advises use within 24 h of dilution."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-10-29",
+    "setid": "35e0d160-813f-41d7-a382-d2cab6485d9c",
+    "section": "dosage_and_administration",
+    "quote": "Ondansetron Injection is compatible and stable at room temperature under normal lighting conditions for 48 hours after dilution with the following intravenous fluids: 0.9% Sodium Chloride Injection, 5%",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e0d160-813f-41d7-a382-d2cab6485d9c"
+   }
+  ]
+ },
+ {
+  "a": "midazolam",
+  "b": "pantoprazole",
+  "result": "no",
+  "note": {
+   "ar": "غير متوافق عبر Y-site.",
+   "en": "Incompatible by Y-site."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-06",
+    "setid": "3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b",
+    "section": "dosage_and_administration",
+    "quote": "Midazolam hydrochloride is incompatible with Y-site administration of PROTONIX I.V. •",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b"
+   }
+  ]
+ },
+ {
+  "a": "ondansetron",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "المحاليل القلوية قد ترسّبه.",
+   "en": "Alkaline solutions may precipitate it."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-10-29",
+    "setid": "35e0d160-813f-41d7-a382-d2cab6485d9c",
+    "section": "dosage_and_administration",
+    "quote": "Do not mix Ondansetron Injection with solutions for which physical and chemical compatibility has not been established. In particular, this applies to alkaline solutions as a precipitate may form. Inspect the",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35e0d160-813f-41d7-a382-d2cab6485d9c"
+   }
+  ]
+ },
+ {
+  "a": "furosemide",
+  "b": "ciprofloxacin",
+  "result": "no",
+  "note": {
+   "ar": "المحاليل الحامضية ترسّب furosemide.",
+   "en": "Acidic solutions precipitate furosemide."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-21",
+    "setid": "7ecaa5af-d186-4380-b105-e7e528f75cc7",
+    "section": "dosage_and_administration",
+    "quote": "Acid solutions, including other parenteral medications (e.g., labetalol, ciprofloxacin, amrinone, milrinone) must not be administered concurrently in the same infusion because they may cause precipitation of the furosemide. In",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ecaa5af-d186-4380-b105-e7e528f75cc7"
+   }
+  ]
+ },
+ {
+  "a": "furosemide",
+  "b": "NS",
+  "result": "cond",
+  "note": {
+   "ar": "بعد تعديل pH المحلول فوق 5.5، وبسرعة لا تتجاوز 4 mg/دقيقة.",
+   "en": "After adjusting fluid pH above 5.5; no faster than 4 mg/min."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-21",
+    "setid": "7ecaa5af-d186-4380-b105-e7e528f75cc7",
+    "section": "dosage_and_administration",
+    "quote": "add the furosemide to either Sodium Chloride Injection USP, Lactated Ringer's Injection USP, or Dextrose (5%) Injection USP after pH has been adjusted to above 5.5, and administer as a controlled intravenous infusion at a rate not greater than 4 mg/min.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ecaa5af-d186-4380-b105-e7e528f75cc7"
+   }
+  ]
+ },
+ {
+  "a": "furosemide",
+  "b": "LR",
+  "result": "cond",
+  "note": {
+   "ar": "بعد تعديل pH المحلول فوق 5.5، وبسرعة لا تتجاوز 4 mg/دقيقة.",
+   "en": "After adjusting fluid pH above 5.5; no faster than 4 mg/min."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-21",
+    "setid": "7ecaa5af-d186-4380-b105-e7e528f75cc7",
+    "section": "dosage_and_administration",
+    "quote": "add the furosemide to either Sodium Chloride Injection USP, Lactated Ringer's Injection USP, or Dextrose (5%) Injection USP after pH has been adjusted to above 5.5, and administer as a controlled intravenous infusion at a rate not greater than 4 mg/min.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ecaa5af-d186-4380-b105-e7e528f75cc7"
+   }
+  ]
+ },
+ {
+  "a": "furosemide",
+  "b": "D5W",
+  "result": "cond",
+  "note": {
+   "ar": "بعد تعديل pH المحلول فوق 5.5، وبسرعة لا تتجاوز 4 mg/دقيقة.",
+   "en": "After adjusting fluid pH above 5.5; no faster than 4 mg/min."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-21",
+    "setid": "7ecaa5af-d186-4380-b105-e7e528f75cc7",
+    "section": "dosage_and_administration",
+    "quote": "add the furosemide to either Sodium Chloride Injection USP, Lactated Ringer's Injection USP, or Dextrose (5%) Injection USP after pH has been adjusted to above 5.5, and administer as a controlled intravenous infusion at a rate not greater than 4 mg/min.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ecaa5af-d186-4380-b105-e7e528f75cc7"
+   }
+  ]
+ },
+ {
+  "a": "norepinephrine",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "غير متوافقين.",
+   "en": "Incompatible."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-10-15",
+    "setid": "5ae65432-04a1-4b6b-8536-2535064fc782",
+    "section": "precautions",
+    "quote": "norepinephrine and dobutamine are incompatible with sodium bicarbonate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ae65432-04a1-4b6b-8536-2535064fc782"
+   },
+   {
+    "src": "FDA label, 2026-12-01",
+    "setid": "a780de58-8e50-4e61-ade8-0b6224708231",
+    "section": "dosage_and_administration",
+    "quote": "Avoid contact with iron salts and alkalizing and oxidizing agents. Whole",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a780de58-8e50-4e61-ade8-0b6224708231"
+   }
+  ]
+ },
+ {
+  "a": "dobutamine",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "غير متوافقين.",
+   "en": "Incompatible."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-10-15",
+    "setid": "5ae65432-04a1-4b6b-8536-2535064fc782",
+    "section": "precautions",
+    "quote": "norepinephrine and dobutamine are incompatible with sodium bicarbonate",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ae65432-04a1-4b6b-8536-2535064fc782"
+   }
+  ]
+ },
+ {
+  "a": "dopamine",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "dopamine يتعطل في الوسط القلوي.",
+   "en": "Dopamine is inactivated in alkaline solution."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-10-21",
+    "setid": "08f23f6e-150d-45ea-098e-f2edf64c21a1",
+    "section": "dosage_and_administration",
+    "quote": "Dopamine HCl in Dextrose Injection is incompatible with the following products; therefore, avoid simultaneous administration (through the same infusion set): • Sodium bicarbonate or other alkalinizing substances, because dopamine is inactivated in alkaline solution. • Blood, because of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08f23f6e-150d-45ea-098e-f2edf64c21a1"
+   }
+  ]
+ },
+ {
+  "a": "calcium gluconate",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "يترسب.",
+   "en": "Precipitates."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-08",
+    "setid": "d6db3a1c-ed02-48fc-9134-ea1d58acf42e",
+    "section": "dosage_and_administration",
+    "quote": "Calcium Gluconate Injection is not physically compatible with fluids containing phosphate or bicarbonate. Precipitation may result if mixed. See FPI",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6db3a1c-ed02-48fc-9134-ea1d58acf42e"
+   },
+   {
+    "src": "FDA label, 2026-10-15",
+    "setid": "5ae65432-04a1-4b6b-8536-2535064fc782",
+    "section": "precautions",
+    "quote": "The addition of sodium bicarbonate to parenteral solutions containing calcium should be avoided, except where compatibility has been previously established. Precipitation or haze may result from sodium",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ae65432-04a1-4b6b-8536-2535064fc782"
+   }
+  ]
+ },
+ {
+  "a": "calcium gluconate",
+  "b": "potassium phosphate",
+  "result": "no",
+  "note": {
+   "ar": "الفوسفات يترسب مع الكالسيوم.",
+   "en": "Phosphate precipitates with calcium."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-08",
+    "setid": "d6db3a1c-ed02-48fc-9134-ea1d58acf42e",
+    "section": "dosage_and_administration",
+    "quote": "Calcium Gluconate Injection is not physically compatible with fluids containing phosphate or bicarbonate. Precipitation may result if mixed. See FPI",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6db3a1c-ed02-48fc-9134-ea1d58acf42e"
+   }
+  ]
+ },
+ {
+  "a": "calcium gluconate",
+  "b": "sodium phosphate",
+  "result": "no",
+  "note": {
+   "ar": "الفوسفات يترسب مع الكالسيوم.",
+   "en": "Phosphate precipitates with calcium."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-08",
+    "setid": "d6db3a1c-ed02-48fc-9134-ea1d58acf42e",
+    "section": "dosage_and_administration",
+    "quote": "Calcium Gluconate Injection is not physically compatible with fluids containing phosphate or bicarbonate. Precipitation may result if mixed. See FPI",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d6db3a1c-ed02-48fc-9134-ea1d58acf42e"
+   }
+  ]
+ },
+ {
+  "a": "piperacillin",
+  "b": "LR",
+  "result": "no",
+  "note": {
+   "ar": "نشرة piperacillin/tazobactam هذه تمنع Ringer.",
+   "en": "This piperacillin/tazobactam label rules out Ringer's."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "668a2730-e95a-4639-a506-ae95a6502ca1",
+    "section": "dosage_and_administration",
+    "quote": "LACTATED RINGER'S SOLUTION IS NOT COMPATIBLE WITH PIPERACILLIN AND TAZOBACTAM FOR INJECTION, USP.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=668a2730-e95a-4639-a506-ae95a6502ca1"
+   }
+  ]
+ },
+ {
+  "a": "piperacillin",
+  "b": "gentamicin",
+  "result": "cond",
+  "note": {
+   "ar": "عبر Y-site بمخففات وتراكيز محددة فقط. لا يُخلطان بنفس الكيس.",
+   "en": "Y-site only, with stated diluents and concentrations. Do not mix in one bag."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "668a2730-e95a-4639-a506-ae95a6502ca1",
+    "section": "drug_interactions",
+    "quote": "Piperacillin and tazobactam for injection is compatible with amikacin and gentamicin for simultaneous Y-site infusion in certain diluents and at specific concentrations.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=668a2730-e95a-4639-a506-ae95a6502ca1"
+   }
+  ]
+ },
+ {
+  "a": "piperacillin",
+  "b": "tobramycin",
+  "result": "no",
+  "note": {
+   "ar": "غير متوافق عبر Y-site.",
+   "en": "Not compatible by Y-site."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "668a2730-e95a-4639-a506-ae95a6502ca1",
+    "section": "drug_interactions",
+    "quote": "Piperacillin and tazobactam for injection is not compatible with tobramycin for simultaneous Y-site infusion [see",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=668a2730-e95a-4639-a506-ae95a6502ca1"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "ceftazidime",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "digoxin",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "furosemide",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "heparin",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "magnesium sulfate",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "piperacillin",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "sodium bicarbonate",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "potassium phosphate",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "sodium phosphate",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "aminophylline",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "cefazolin",
+  "result": "no",
+  "note": {
+   "ar": "يترسب عبر Y-site. استخدم خطاً منفصلاً.",
+   "en": "Precipitates by Y-site. Use a separate line."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "Table 3: Y-SITE INJECTION INCOMPATIBILITY D 5 W = Dextrose 5% in Sterile Water, NS = Normal Saline Drug Vehicle Amiodarone Concentration Aminophylline D 5 W; NS 4 mg/mL Amoxicillin Sodium-Clavulanic Acid unknown 12.5 mg/mL Ampicillin Sodium-Sulbactam Sodium NS 6 mg/mL Argatroban D 5 W 1.8 mg/mL Bivalirudin D 5 W 4 mg/mL Cefamandole Nafate D 5 W 4 mg/mL Cefazolin Sodium D 5 W 4 mg/mL Ceftazidime D 5 W 6 mg/mL Digoxin D 5 W 6 mg/mL Furosemide (10 mg/mL) D 5 W 6 mg/mL Mezlocillin Sodium D 5 W 4 mg/mL Heparin Sodium D 5 W -- Imipenem-Cilastin Sodium D 5 W 6 mg/mL Magnesium Sulfate (500 mg/mL) D 5 W 6 mg/mL Micafungin NS 4 mg/mL Piperacillin Sodium –Tazobactam Sodium D 5 W 6 mg/mL Potassium Phosphates D 5 W 6 mg/mL Sodium Bicarbonate D 5 W 3 mg/mL Sodium Nitroprusside D 5 W 1.5, 6 and 15 mg/mL Sodium Phosphates D 5 W 6 mg/mL Intravenous to Oral Transition Patients whose arrhythmias have been",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "amiodarone",
+  "b": "D5W",
+  "result": "ok",
+  "note": {
+   "ar": "المخفف المعتمد. راجع نوع العبوة ومدة الثبات.",
+   "en": "The labelled diluent. Check container type and stability time."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-11",
+    "setid": "0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c",
+    "section": "dosage_and_administration",
+    "quote": "5% Dextrose in Water (D 5 W) 1.0 - 6.0 Polyolefin, Glass Physically compatible, with no amiodarone loss at 24 hours at room temperature. Admixture",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a28ae25-7cc4-4ac0-a2ba-7820fb93e25c"
+   }
+  ]
+ },
+ {
+  "a": "ampicillin",
+  "b": "NS",
+  "result": "cond",
+  "note": {
+   "ar": "الثبات محدود حسب التركيز والحرارة. استعمله فور التحضير.",
+   "en": "Stability is limited by concentration and temperature. Use promptly."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-22",
+    "setid": "12b6ac82-ca74-4f88-99ea-ae4a1c419b70",
+    "section": "dosage_and_administration",
+    "quote": "0.9% Sodium Chloride Injection, USP 30 mg/mL 24 hours 0.9% Sodium Chloride Injection, USP up to 20 mg/mL 48",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12b6ac82-ca74-4f88-99ea-ae4a1c419b70"
+   }
+  ]
+ },
+ {
+  "a": "ampicillin",
+  "b": "D5W",
+  "result": "cond",
+  "note": {
+   "ar": "ثبات قصير جداً في الدكستروز: ساعة واحدة حتى 20 mg/mL.",
+   "en": "Very short stability in dextrose: 1 hour at up to 20 mg/mL."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-22",
+    "setid": "12b6ac82-ca74-4f88-99ea-ae4a1c419b70",
+    "section": "dosage_and_administration",
+    "quote": "5% Dextrose Injection, USP up to 20 mg/mL 1 hour 5%",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12b6ac82-ca74-4f88-99ea-ae4a1c419b70"
+   }
+  ]
+ },
+ {
+  "a": "ampicillin",
+  "b": "LR",
+  "result": "cond",
+  "note": {
+   "ar": "ثبات محدود، حتى 30 mg/mL.",
+   "en": "Limited stability, up to 30 mg/mL."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-22",
+    "setid": "12b6ac82-ca74-4f88-99ea-ae4a1c419b70",
+    "section": "dosage_and_administration",
+    "quote": "Lactated Ringer’s Injection, USP up to 30 mg/mL 8 hours Refrigerated",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=12b6ac82-ca74-4f88-99ea-ae4a1c419b70"
+   }
+  ]
+ }
+]

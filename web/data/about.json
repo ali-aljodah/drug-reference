@@ -1,0 +1,198 @@
+{
+ "sources": [
+  {
+   "name": "openFDA (Structured Product Labeling)",
+   "url": "https://open.fda.gov/apis/drug/label/",
+   "use": {
+    "ar": "نص النشرات الرسمية في كل الأدوات",
+    "en": "Official label text in every tool"
+   },
+   "license": {
+    "ar": "بيانات حكومية أمريكية، تعلن openFDA أنها ملك عام (CC0) ما لم يُذكر غير ذلك",
+    "en": "US government data; openFDA states public domain (CC0) unless noted"
+   }
+  },
+  {
+   "name": "DailyMed (NLM)",
+   "url": "https://dailymed.nlm.nih.gov/",
+   "use": {
+    "ar": "رابط النشرة الأصلية لكل اقتباس",
+    "en": "Link to the original label for each quote"
+   },
+   "license": {
+    "ar": "موقع حكومي أمريكي، روابط فقط",
+    "en": "US government site, links only"
+   }
+  },
+  {
+   "name": "RxNorm / RxNav (NLM)",
+   "url": "https://lhncbc.nlm.nih.gov/RxNav/",
+   "use": {
+    "ar": "تحويل الاسم التجاري إلى مادة فعالة واقتراحات البحث",
+    "en": "Trade name to ingredient, search suggestions"
+   },
+   "license": {
+    "ar": "خدمة حكومية مجانية؛ راجع شروط NLM قبل النشر",
+    "en": "Free government service; review NLM terms before publishing"
+   }
+  },
+  {
+   "name": "DDInter 2.0, via openmrs-ddi-knowledge-base",
+   "url": "https://github.com/pbiondich/openmrs-ddi-knowledge-base",
+   "use": {
+    "ar": "295,184 زوج تداخل بين 2,283 دواء",
+    "en": "295,184 interaction pairs across 2,283 drugs"
+   },
+   "license": {
+    "ar": "غير تجارية: CC BY-NC-SA 4.0 حسب صفحة شروط DDInter الأصلية (لم يُعثر على شروط منفصلة للإصدار 2.0). ملف ddi.json نسخة معدّلة منها وبنفس الرخصة. الاستشهاد: Xiong G et al., NAR 2025;53(D1):D1356. مأخوذ عبر مستودع openmrs-ddi-knowledge-base (MPL 2.0). لا يُستخدم في منتج مدفوع بلا إذن.",
+    "en": "Non-commercial: CC BY-NC-SA 4.0 per the original DDInter terms page (no separate 2.0 terms were found). ddi.json is an adapted copy under the same licence. Cite: Xiong G et al., NAR 2025;53(D1):D1356. Obtained via openmrs-ddi-knowledge-base (MPL 2.0). Not for a paid product without permission."
+   }
+  },
+  {
+   "name": "egyptian-drug-database",
+   "url": "https://github.com/karem505/egyptian-drug-database",
+   "use": {
+    "ar": "15,409 اسم تجاري مع التركيب والشركة والعبوات (السوق المصري)",
+    "en": "15,409 trade names with composition, maker and packs (Egyptian market)"
+   },
+   "license": {
+    "ar": "CC0-1.0 حسب README. مصدر البيانات الأصلي غير مذكور فيما قرأته",
+    "en": "CC0-1.0 per its README. Original data source is not stated in the parts read"
+   }
+  },
+  {
+   "name": "LactMed (NICHD / NLM)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK501922/",
+   "use": {
+    "ar": "ملخص الرضاعة لـ 1,467 مادة",
+    "en": "Lactation summaries for 1,467 substances"
+   },
+   "license": {
+    "ar": "ملك عام، مع ذكر المصدر. استُثني فصل واحد يحمل رخصة. LactMed علامة مسجلة لوزارة الصحة الأمريكية",
+    "en": "Public domain, attribution given. One licensed chapter left out. LactMed is a registered trademark of the US HHS"
+   }
+  },
+  {
+   "name": "LiverTox (NIDDK)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547852/",
+   "use": {
+    "ar": "درجات ونصوص السمّية الكبدية",
+    "en": "Liver injury grades and text"
+   },
+   "license": {
+    "ar": "بلا حقوق نشر حسب نص الموقع، ويُطلب ذكر المصدر",
+    "en": "Copyright free per its own statement; acknowledgment requested"
+   }
+  },
+  {
+   "name": "WHO electronic Essential Medicines List (eEML), World Health Organization, 2020 (beta version 1.0)",
+   "url": "https://list.essentialmeds.org/",
+   "use": {
+    "ar": "قائمة الأدوية الأساسية والاستطبابات والأشكال",
+    "en": "Essential medicines, indications and forms"
+   },
+   "license": {
+    "ar": "CC BY 3.0 IGO. اقتباس معدّل من عمل أصلي لمنظمة الصحة العالمية؛ الآراء مسؤولية المُعدّ ولا تعتمدها المنظمة. لا يُستخدم لترويج منتجات تجارية ولا يوحي بتأييد المنظمة",
+    "en": "CC BY 3.0 IGO. This is an adaptation of an original work by World Health Organization (WHO). Views and opinions expressed in the adaptation are the sole responsibility of its author and are not endorsed by WHO. Not for promoting commercial products"
+   }
+  },
+  {
+   "name": "IBM Plex Sans Arabic",
+   "url": "https://github.com/IBM/plex",
+   "use": {
+    "ar": "الخط",
+    "en": "Typeface"
+   },
+   "license": {
+    "ar": "SIL OFL 1.1",
+    "en": "SIL OFL 1.1"
+   }
+  }
+ ],
+ "limits": [
+  {
+   "k": "search",
+   "t": {
+    "ar": "النشرات أمريكية وبالإنجليزية. الدواء غير المسجل في أمريكا لا نشرة له هنا. الخلاصة العربية لـ 15 دواء فقط. الأسماء التجارية مصرية لا عراقية، وقد يختلف التركيب لنفس الاسم.",
+    "en": "Labels are American and in English. Drugs not marketed in the US have no label here. Summaries cover 15 drugs only. Trade names are Egyptian, not Iraqi; the same name may differ in composition."
+   }
+  },
+  {
+   "k": "inter",
+   "t": {
+    "ar": "الدرجة آلية من DDInter ومن موضع الذكر في النشرة، ولم يراجعها صيدلي. قد يكون الذكر في النشرة لسبب غير التداخل. الأعشاب والمكملات 13 فقط، وgrapefruit يعتمد على النشرة وحدها. غياب النتيجة لا يعني الأمان.",
+    "en": "Severity is automatic, from DDInter and from where the label mentions the drug; no pharmacist has reviewed it. A mention may be there for another reason. Only 13 herbs and supplements; grapefruit relies on labels alone. No result does not mean safe."
+   }
+  },
+  {
+   "k": "peds",
+   "t": {
+    "ar": "33 جرعة موثقة. بعض حدود العمر تقريب مني (مثل حد 24 شهراً للجنتاميسين). لا تعديل لوظيفة الكلى أو الخدّج. تركيز الشراب يختلف حسب الشركة، طابقه مع العبوة.",
+    "en": "33 sourced doses. Some age cut-offs are approximations (e.g. 24 months for gentamicin). No renal or preterm adjustment. Syrup strength varies by maker; match it to the bottle."
+   }
+  },
+  {
+   "k": "renal",
+   "t": {
+    "ar": "14 دواء. الجداول للبالغين. حساب الأطفال يعطي eGFR فقط. لا يصلح عند الفشل الكلوي الحاد أو الغسيل.",
+    "en": "14 drugs. Tables are for adults. The child mode gives eGFR only. Not valid in acute kidney injury or dialysis."
+   }
+  },
+  {
+   "k": "allergy",
+   "t": {
+    "ar": "16 مادة. درجة الخطر حكم تحريري مبني على موضع التحذير في النشرة، وليست تصنيفاً رسمياً.",
+    "en": "16 entries. The risk level is an editorial call based on the label warning, not an official classification."
+   }
+  },
+  {
+   "k": "tox",
+   "t": {
+    "ar": "12 مادة. بعض الخطوات (علامات الحديد، الترطيب والقلونة مع methotrexate) من علم الأدوية العام وليست من الاقتباس المعروض. تحتاج مراجعة مختص سموم قبل الاعتماد.",
+    "en": "12 agents. Some steps (iron signs, hydration and alkalinisation with methotrexate) come from general pharmacology, not the quote shown. A toxicologist must review them before use."
+   }
+  },
+  {
+   "k": "iv",
+   "t": {
+    "ar": "46 زوجاً فقط، من النشرات. لا يوجد بديل مجاني كامل لمراجع التوافق المتخصصة مثل Trissel's. ما لا يظهر يُعامل كغير متوافق.",
+    "en": "46 pairs only, from labels. No complete free equivalent of specialist references such as Trissel's exists. Treat anything missing as incompatible."
+   }
+  },
+  {
+   "k": "tpn",
+   "t": {
+    "ar": "الثوابت وحدود التحذير قيم شائعة لم تُطابق مع نص إرشادات ASPEN أو ESPGHAN. فحص الكالسيوم والفوسفات أولي وليس بديلاً عن منحنيات الشركة. حدود الأطفال مبسطة ولا تصلح للخدّج.",
+    "en": "Constants and alert limits are common values, not checked against the ASPEN or ESPGHAN text. The calcium-phosphate check is a first screen, not a replacement for manufacturer curves. Paediatric limits are simplified and not for preterm infants."
+   }
+  },
+  {
+   "k": "moa",
+   "t": {
+    "ar": "15 مخططاً. الخطوات الوسطى مكتوبة من علم الأدوية العام، والاقتباس يدعم الآلية الأساسية. باقي الأدوية يظهر لها نص النشرة.",
+    "en": "15 diagrams. Intermediate steps are written from general pharmacology; the quote supports the core mechanism. Other drugs show label text."
+   }
+  },
+  {
+   "k": "preg",
+   "t": {
+    "ar": "الحمل: نص نشرة FDA فقط. الرضاعة: نص LactMed الأصلي بالإنجليزية مع النشرة. لا يوجد تصنيف خطورة، والبيانات نسخة محمّلة في ديسمبر 2026 ولا تتحدث وحدها.",
+    "en": "Pregnancy: FDA label text only. Lactation: original LactMed text plus the label. No risk grade. The data is a December 2026 copy and does not update itself."
+   }
+  },
+  {
+   "k": "liver",
+   "t": {
+    "ar": "الدرجة تقيس احتمال أن يسبب الدواء أذى كبدياً، ولا تقيس شدته ولا تعطي تعديل جرعة. عند اختلاف الفصل مع القائمة الرئيسية تُعرض الدرجتان. النص بالإنجليزية.",
+    "en": "The grade measures how likely a drug is to cause liver injury, not how severe it is, and gives no dose adjustment. Where a chapter and the master list disagree, both are shown."
+   }
+  },
+  {
+   "k": "who",
+   "t": {
+    "ar": "قائمة إرشادية عالمية وليست القائمة الوطنية العراقية. النسخة الملزمة هي ملف PDF الرسمي من المنظمة. الأدوية المحذوفة من القائمة غير معروضة.",
+    "en": "A global model list, not the Iraqi national list. The binding version is WHO's official PDF. Medicines removed from the list are not shown."
+   }
+  }
+ ]
+}

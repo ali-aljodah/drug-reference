@@ -1,0 +1,222 @@
+[
+ {
+  "a": "warfarin",
+  "b": "aspirin",
+  "severity": "major",
+  "effect": {
+   "ar": "خطر نزف أعلى: تثبيط الصفيحات فوق منع التخثر.",
+   "en": "Higher bleeding risk: platelet inhibition on top of anticoagulation."
+  },
+  "action": {
+   "ar": "تجنبه إلا بقرار طبي واضح، مع مراقبة INR وعلامات النزف.",
+   "en": "Avoid unless clearly indicated; monitor INR and bleeding."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "694e258d-86bd-440c-870b-a7d27fb1c467",
+    "section": "drug_interactions",
+    "quote": "Antiplatelet Agents aspirin, cilostazol, clopidogrel, dipyridamole, prasugrel, ticlopidine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=694e258d-86bd-440c-870b-a7d27fb1c467"
+   }
+  ]
+ },
+ {
+  "a": "warfarin",
+  "b": "ibuprofen",
+  "severity": "major",
+  "effect": {
+   "ar": "خطر نزف أعلى، خصوصاً المعدة.",
+   "en": "Higher bleeding risk, especially gastric."
+  },
+  "action": {
+   "ar": "فضّل acetaminophen بجرعة معتدلة وراقب INR.",
+   "en": "Prefer moderate-dose acetaminophen and monitor INR."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "694e258d-86bd-440c-870b-a7d27fb1c467",
+    "section": "drug_interactions",
+    "quote": "Nonsteroidal Anti-Inflammatory Agents celecoxib, diclofenac, diflunisal, fenoprofen, ibuprofen, indomethacin, ketoprofen,",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=694e258d-86bd-440c-870b-a7d27fb1c467"
+   }
+  ]
+ },
+ {
+  "a": "simvastatin",
+  "b": "clarithromycin",
+  "severity": "contraindicated",
+  "effect": {
+   "ar": "ارتفاع كبير بتركيز simvastatin وخطر انحلال العضلات.",
+   "en": "Large rise in simvastatin level with rhabdomyolysis risk."
+  },
+  "action": {
+   "ar": "أوقف simvastatin خلال فترة المضاد أو غيّر المضاد.",
+   "en": "Stop simvastatin during the course, or change the antibiotic."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-02-10",
+    "setid": "cf859977-2d84-0fcb-e053-2a95a90a6269",
+    "section": "contraindications",
+    "quote": "erythromycin, clarithromycin, telithromycin, nefazodone, and cobicistat-containing products) [see Warnings and",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cf859977-2d84-0fcb-e053-2a95a90a6269"
+   }
+  ]
+ },
+ {
+  "a": "sildenafil",
+  "b": "nitroglycerin",
+  "severity": "contraindicated",
+  "effect": {
+   "ar": "هبوط ضغط شديد قد يكون قاتلاً.",
+   "en": "Severe, potentially fatal hypotension."
+  },
+  "action": {
+   "ar": "ممنوع تماماً. اسأل عن كل أشكال النترات قبل الصرف.",
+   "en": "Never combine. Ask about every nitrate form before dispensing."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2024-07-16",
+    "setid": "46dff4c0-9a6c-20f9-e054-00144ff8d46c",
+    "section": "contraindications",
+    "quote": "Concomitant use of organic nitrates in any form, either regularly or intermittently, because of the greater risk of hypotension [",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46dff4c0-9a6c-20f9-e054-00144ff8d46c"
+   }
+  ]
+ },
+ {
+  "a": "clopidogrel",
+  "b": "omeprazole",
+  "severity": "major",
+  "effect": {
+   "ar": "omeprazole يثبط CYP2C19 فيضعف مفعول clopidogrel.",
+   "en": "Omeprazole inhibits CYP2C19 and weakens clopidogrel."
+  },
+  "action": {
+   "ar": "تجنبه. اسأل الطبيب عن pantoprazole كبديل.",
+   "en": "Avoid. Consider pantoprazole with the prescriber."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-02-25",
+    "setid": "553b4938-4462-4aeb-e054-00144ff88e88",
+    "section": "drug_interactions",
+    "quote": "Avoid concomitant use of clopidogrel bisulfate with omeprazole or esomeprazole. In clinical studies, omeprazole was shown to reduce significantly the antiplatelet activity of clopidogrel bisulfate when given concomitantly or 12 hours apart. A similar reduction in",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=553b4938-4462-4aeb-e054-00144ff88e88"
+   }
+  ]
+ },
+ {
+  "a": "lisinopril",
+  "b": "spironolactone",
+  "severity": "major",
+  "effect": {
+   "ar": "ارتفاع البوتاسيوم، والخطر أكبر مع ضعف الكلى أو السكري.",
+   "en": "High potassium, worse with renal impairment or diabetes."
+  },
+  "action": {
+   "ar": "راقب البوتاسيوم والكرياتينين بتكرار.",
+   "en": "Check potassium and creatinine frequently."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-08",
+    "setid": "4aa518e1-d989-1fde-e054-00144ff88e88",
+    "section": "drug_interactions",
+    "quote": "Potassium-sparing diuretics (spironolactone, amiloride, triamterene, and others) can increase the risk of hyperkalemia. Therefore, if concomitant use of such agents is indicated, monitor the patient’s serum potassium frequently. 7.2 Antidiabetics",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4aa518e1-d989-1fde-e054-00144ff88e88"
+   }
+  ]
+ },
+ {
+  "a": "digoxin",
+  "b": "amiodarone",
+  "severity": "major",
+  "effect": {
+   "ar": "تركيز digoxin يرتفع نحو 70%.",
+   "en": "Digoxin level rises by about 70%."
+  },
+  "action": {
+   "ar": "قِس المستوى واخفض جرعة digoxin 30 إلى 50% ثم راقب.",
+   "en": "Measure the level, cut the digoxin dose by 30 to 50% and monitor."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2019-05-08",
+    "setid": "f6c7ca21-1c76-4838-8fb9-e1bec6001d8b",
+    "section": "drug_interactions",
+    "quote": "Amiodarone 70% NA Measure serum digoxin concentrations before initiating concomitant drugs. Reduce digoxin concentrations by decreasing dose by approximately 30-50% or by modifying the dosing frequency and continue monitoring.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6c7ca21-1c76-4838-8fb9-e1bec6001d8b"
+   }
+  ]
+ },
+ {
+  "a": "ciprofloxacin",
+  "b": "tizanidine",
+  "severity": "contraindicated",
+  "effect": {
+   "ar": "هبوط ضغط ونعاس شديد.",
+   "en": "Marked hypotension and sedation."
+  },
+  "action": {
+   "ar": "ممنوع معاً.",
+   "en": "Do not combine."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-05",
+    "setid": "74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8",
+    "section": "drug_interactions",
+    "quote": "Concomitant administration of tizanidine and Ciprofloxacin is contraindicated due to the potentiation of hypotensive and sedative effects of tizanidine [ see",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8"
+   }
+  ]
+ },
+ {
+  "a": "diazepam",
+  "b": "tramadol",
+  "severity": "major",
+  "effect": {
+   "ar": "نعاس عميق وتثبيط تنفس قد يؤدي للوفاة.",
+   "en": "Profound sedation and potentially fatal respiratory depression."
+  },
+  "action": {
+   "ar": "تجنبه. إن كان لازماً: أقل جرعة وأقصر مدة.",
+   "en": "Avoid. If essential: lowest dose, shortest time."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-03",
+    "setid": "6b0b95b2-ae4c-42e8-9f2e-bcdaffda62e2",
+    "section": "boxed_warning",
+    "quote": "Concomitant use of opioids with benzodiazepines or other central nervous system (CNS) depressants, including alcohol, may result in profound sedation, respiratory depression, coma, and death. Reserve",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b0b95b2-ae4c-42e8-9f2e-bcdaffda62e2"
+   }
+  ]
+ },
+ {
+  "a": "sertraline",
+  "b": "linezolid",
+  "severity": "contraindicated",
+  "effect": {
+   "ar": "خطر متلازمة السيروتونين.",
+   "en": "Serotonin syndrome risk."
+  },
+  "action": {
+   "ar": "ممنوع. اترك 14 يوماً بعد MAOI.",
+   "en": "Contraindicated. Leave 14 days after an MAOI."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "8f5a71b2-2821-46a0-ac65-28d9b2db73ec",
+    "section": "contraindications",
+    "quote": "Taking, or within 14 days of stopping, MAOIs, (including the MAOIs linezolid and intravenous methylene blue) because of an increased risk of serotonin syndrome [See Warnings and Precautions (5.2) ,",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f5a71b2-2821-46a0-ac65-28d9b2db73ec"
+   }
+  ]
+ }
+]

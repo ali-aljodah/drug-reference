@@ -1,0 +1,290 @@
+[
+ {
+  "kind": "sulfa",
+  "drug": "sulfamethoxazole + trimethoprim",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع عند حساسية السلفا.",
+   "en": "Contraindicated in sulfonamide allergy."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "contraindications",
+    "quote": "known hypersensitivity to trimethoprim or sulfonamides • history",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   }
+  ]
+ },
+ {
+  "kind": "sulfa",
+  "drug": "sulfasalazine",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع عند حساسية السلفا أو الساليسيلات.",
+   "en": "Contraindicated in sulfonamide or salicylate allergy."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "3254432e-87a4-4af0-afd1-d9e6f1b0efd4",
+    "section": "contraindications",
+    "quote": "Patients hypersensitive to sulfasalazine, its metabolites, sulfonamides, or salicylates.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3254432e-87a4-4af0-afd1-d9e6f1b0efd4"
+   }
+  ]
+ },
+ {
+  "kind": "sulfa",
+  "drug": "celecoxib",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع بعد تفاعل تحسسي من السلفا.",
+   "en": "Contraindicated after an allergic-type reaction to sulfonamides."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-16",
+    "setid": "408b30d6-f5c2-4239-b993-d8f77a8e160b",
+    "section": "contraindications",
+    "quote": "patients who have demonstrated allergic-type reactions to sulfonamides [see Warnings and",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=408b30d6-f5c2-4239-b993-d8f77a8e160b"
+   }
+  ]
+ },
+ {
+  "kind": "sulfa",
+  "drug": "hydrochlorothiazide",
+  "risk": "high",
+  "note": {
+   "ar": "النشرة تمنعه عند حساسية مشتقات السلفا. التصالب الفعلي مع سلفا المضادات محل نقاش علمي.",
+   "en": "The label contraindicates it with sulfonamide-derived drug allergy. True cross-reactivity with antibiotic sulfonamides is debated."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-29",
+    "setid": "0fc94bc2-fa38-439a-a609-1b4130cdacb1",
+    "section": "contraindications",
+    "quote": "Hypersensitivity to this product or other sulfonamide derived drugs is also contraindicated.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0fc94bc2-fa38-439a-a609-1b4130cdacb1"
+   }
+  ]
+ },
+ {
+  "kind": "sulfa",
+  "drug": "acetazolamide",
+  "risk": "high",
+  "note": {
+   "ar": "مشتق سلفا، والنشرة تذكر احتمال التصالب التحسسي ضمن موانع الاستعمال.",
+   "en": "Sulfonamide derivative; the label lists possible cross-sensitivity under contraindications."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-17",
+    "setid": "78f78919-a6ba-4072-bc45-2ab3637ed894",
+    "section": "contraindications",
+    "quote": "Since acetazolamide is a sulfonamide derivative, cross sensitivity between acetazolamide, sulfonamides and other sulfonamide derivatives is possible. Acetazolamide",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=78f78919-a6ba-4072-bc45-2ab3637ed894"
+   }
+  ]
+ },
+ {
+  "kind": "sulfa",
+  "drug": "furosemide",
+  "risk": "medium",
+  "note": {
+   "ar": "مرضى حساسية السلفا قد يتحسسون منه.",
+   "en": "Patients allergic to sulfonamides may also be allergic to it."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-16",
+    "setid": "62bd4d71-5874-36f1-e063-6294a90a30d7",
+    "section": "precautions",
+    "quote": "Patients allergic to sulfonamides may also be allergic to Furosemide tablets. The",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62bd4d71-5874-36f1-e063-6294a90a30d7"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "rasburicase",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع. افحص G6PD قبل البدء.",
+   "en": "Contraindicated. Screen G6PD before starting."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-07-30",
+    "setid": "0ae10bc4-6b65-402f-9db5-2d7753054922",
+    "section": "boxed_warning",
+    "quote": "Do not administer Elitek to patients with glucose-6-phosphate dehydrogenase (G6PD) deficiency. Immediately and permanently discontinue Elitek if hemolysis occurs. Screen patients at higher risk for G6PD deficiency (e.g., patients of African or Mediterranean ancestry) prior to starting Elitek therapy ( 4 , 5.2 ).",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "primaquine",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع في النقص الشديد. افحص G6PD قبل البدء.",
+   "en": "Contraindicated in severe deficiency. Test G6PD first."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-02-11",
+    "setid": "1bfbf4ae-81b8-4160-a00d-6322aadd4b59",
+    "section": "contraindications",
+    "quote": "Severe glucose-6-phosphate dehydrogenase (G6PD) deficiency (see WARNINGS, Hemolytic Anemia ).",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "methylene blue",
+  "risk": "high",
+  "note": {
+   "ar": "ممنوع: يسبب انحلال الدم وقد لا يعمل.",
+   "en": "Contraindicated: causes hemolysis and may not work."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-18",
+    "setid": "4f6848e5-35ed-4046-b13c-3032b5ba3232",
+    "section": "contraindications",
+    "quote": "Patients with glucose-6-phosphate dehydrogenase deficiency (G6PD) due to the risk of hemolytic anemia [see",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4f6848e5-35ed-4046-b13c-3032b5ba3232"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "dapsone",
+  "risk": "high",
+  "note": {
+   "ar": "انحلال دم مرتبط بالجرعة. النشرة تطلب الحذر، وصُنّف هنا عالياً لوضوح الخطر.",
+   "en": "Dose-related hemolysis. The label asks for caution; rated high here because the risk is well defined."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-10-29",
+    "setid": "1d026bb6-05da-e9cf-e063-6394a90a2485",
+    "section": "precautions",
+    "quote": "exaggerated in individuals with a glucose-6-phosphate dehydrogenase (G6PD) deficiency, or methemoglobin reductase deficiency, or hemoglobin M. This reaction is frequently dose-related. Dapsone should be given with caution to these patients or if the patient is exposed to other agents or conditions such as infection or",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d026bb6-05da-e9cf-e063-6394a90a2485"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "nitrofurantoin",
+  "risk": "medium",
+  "note": {
+   "ar": "قد يسبب انحلال الدم. أوقفه عند ظهوره.",
+   "en": "May cause hemolysis. Stop it if this occurs."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-07-17",
+    "setid": "536ed022-db80-492d-b6ab-809855ea90fb",
+    "section": "warnings",
+    "quote": "Hemolysis appears to be linked to a glucose-6-phosphate dehydrogenase deficiency in the red blood cells of the affected patients. This deficiency is found in 10 percent of Blacks and a small percentage of ethnic groups of Mediterranean and Near-Eastern origin. Hemolysis is an indication for discontinuing",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=536ed022-db80-492d-b6ab-809855ea90fb"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "sulfamethoxazole + trimethoprim",
+  "risk": "medium",
+  "note": {
+   "ar": "انحلال دم مرتبط بالجرعة.",
+   "en": "Dose-related hemolysis."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "precautions",
+    "quote": "In glucose-6-phosphate dehydrogenase deficient individuals, hemolysis may occur. This reaction is frequently dose-related.",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "sulfasalazine",
+  "risk": "medium",
+  "note": {
+   "ar": "راقب علامات انحلال الدم.",
+   "en": "Watch closely for hemolysis."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "3254432e-87a4-4af0-afd1-d9e6f1b0efd4",
+    "section": "precautions",
+    "quote": "Patients with glucose-6 phosphate dehydrogenase deficiency should be observed closely for signs of hemolytic anemia. This reaction is frequently dose related. If toxic",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3254432e-87a4-4af0-afd1-d9e6f1b0efd4"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "glyburide",
+  "risk": "medium",
+  "note": {
+   "ar": "فضّل بديلاً من خارج السلفونيل يوريا.",
+   "en": "Prefer a non-sulfonylurea."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-01-27",
+    "setid": "bc8df889-25e0-49a0-bbec-a3dfae8bbb8a",
+    "section": "precautions",
+    "quote": "Treatment of patients with glucose 6-phosphate dehydrogenase (G6PD) deficiency with sulfonylurea agents can lead to hemolytic anemia. Because glyburide belongs to the class of sulfonylurea agents, caution should be used in patients with G6PD deficiency and a non-sulfonylurea alternative should be considered. In postmarketing",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bc8df889-25e0-49a0-bbec-a3dfae8bbb8a"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "chloroquine",
+  "risk": "medium",
+  "note": {
+   "ar": "قد يحتاج مراقبة صورة الدم.",
+   "en": "Blood monitoring may be needed."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-29",
+    "setid": "eb02c52d-907c-43fb-aa8f-2f378a9087e7",
+    "section": "precautions",
+    "quote": "Chloroquine may cause hemolysis in glucose-6 phosphate dehydrogenase (G-6-PD) deficiency. Blood monitoring may be needed as hemolytic anemia may occur, in particular in association with other drugs that cause",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=eb02c52d-907c-43fb-aa8f-2f378a9087e7"
+   }
+  ]
+ },
+ {
+  "kind": "g6pd",
+  "drug": "hydroxychloroquine",
+  "risk": "low",
+  "note": {
+   "ar": "حالات مبلّغ عنها. راقب فقر الدم الانحلالي.",
+   "en": "Reported cases. Monitor for hemolytic anemia."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-06-29",
+    "setid": "da435181-0c5a-4188-8d59-51234116b005",
+    "section": "warnings_and_cautions",
+    "quote": "Hemolysis has been reported in patients with glucose-6-phosphate dehydrogenase (G6PD) deficiency. Monitor for hemolytic anemia as this can occur, particularly in association with other drugs that cause",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=da435181-0c5a-4188-8d59-51234116b005"
+   }
+  ]
+ }
+]

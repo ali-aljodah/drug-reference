@@ -1,0 +1,678 @@
+[
+ {
+  "drug": "ciprofloxacin",
+  "route": "PO",
+  "metric": "CrCl",
+  "note": {
+   "ar": "غسيل الكلى: 250-500 mg كل 24 ساعة بعد الجلسة.",
+   "en": "Dialysis: 250-500 mg q24h, after dialysis."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-05",
+    "setid": "74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8",
+    "section": "dosage_and_administration",
+    "quote": "30–50 250–500 mg every12 hours 5–29 250–500 mg every 18 hours Patients on hemodialysis or Peritoneal dialysis 250–500 mg every 24 hours (after dialysis) When",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74e2dd24-5c6e-4dde-a2ab-f2d2e61734d8"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 50",
+    "min": 50.01,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "30-50",
+    "min": 30,
+    "max": 50.01,
+    "dose": {
+     "ar": "250-500 mg q12h",
+     "en": "250-500 mg q12h"
+    }
+   },
+   {
+    "label": "5-29",
+    "min": 5,
+    "max": 30,
+    "dose": {
+     "ar": "250-500 mg q18h",
+     "en": "250-500 mg q18h"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "gabapentin",
+  "route": "PO",
+  "metric": "CrCl",
+  "note": {
+   "ar": "بعد الغسيل تُعطى جرعة إضافية بحسب الجدول.",
+   "en": "Give a post-dialysis supplement per the table."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-09-28",
+    "setid": "09736975-2493-4dbc-bbe0-cc56a1fec53f",
+    "section": "dosage_and_administration",
+    "quote": "Gabapentin Capsules Dosage Based on Renal Function Renal Function Creatinine Clearance (mL/min) Total Daily Dose Range (mg/day) Dose Regimen (mg) ≥ 60 900 to 3600 300 TID 400 TID 600 TID 800 TID 1200 TID > 30 to 59 400 to 1400 200 BID 300 BID 400 BID 500 BID 700 BID > 15 to 29 200 to 700 200 QD 300 QD 400 QD 500 QD 700 QD 15 a",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09736975-2493-4dbc-bbe0-cc56a1fec53f"
+   },
+   {
+    "src": "FDA label, 2026-09-28",
+    "setid": "09736975-2493-4dbc-bbe0-cc56a1fec53f",
+    "section": "dosage_and_administration",
+    "quote": "For patients with creatinine clearance <15 mL/min, reduce daily dose in proportion to creatinine",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=09736975-2493-4dbc-bbe0-cc56a1fec53f"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 60",
+    "min": 60,
+    "max": null,
+    "dose": {
+     "ar": "900-3600 mg/day, TID",
+     "en": "900-3600 mg/day, TID"
+    }
+   },
+   {
+    "label": "30-59",
+    "min": 30,
+    "max": 60,
+    "dose": {
+     "ar": "400-1400 mg/day, BID",
+     "en": "400-1400 mg/day, BID"
+    }
+   },
+   {
+    "label": "15-29",
+    "min": 15,
+    "max": 30,
+    "dose": {
+     "ar": "200-700 mg/day, once daily",
+     "en": "200-700 mg/day, once daily"
+    }
+   },
+   {
+    "label": "< 15",
+    "min": 0,
+    "max": 15,
+    "dose": {
+     "ar": "100-300 mg/day عند CrCl 15، وتُخفض بالتناسب تحته",
+     "en": "100-300 mg/day at CrCl 15, reduced in proportion below it"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "meropenem",
+  "route": "IV",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2025-08-05",
+    "setid": "3b952a55-6ef7-45c8-be21-16eefe37ec2e",
+    "section": "dosage_and_administration",
+    "quote": "greater than 50 Recommended dose (500 mg cSSSI and 1 gram Intra-abdominal infection) Every 8 hours 26-50 Recommended dose Every 12 hours 10-25 One-half recommended dose Every 12 hours less than 10 One-half recommended dose Every 24 hours Meropenem for",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b952a55-6ef7-45c8-be21-16eefe37ec2e"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 50",
+    "min": 50.01,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة الموصى بها كل 8 ساعات",
+     "en": "Recommended dose q8h"
+    }
+   },
+   {
+    "label": "26-50",
+    "min": 26,
+    "max": 50.01,
+    "dose": {
+     "ar": "الجرعة الموصى بها كل 12 ساعة",
+     "en": "Recommended dose q12h"
+    }
+   },
+   {
+    "label": "10-25",
+    "min": 10,
+    "max": 26,
+    "dose": {
+     "ar": "نصف الجرعة كل 12 ساعة",
+     "en": "Half the dose q12h"
+    }
+   },
+   {
+    "label": "< 10",
+    "min": 0,
+    "max": 10,
+    "dose": {
+     "ar": "نصف الجرعة كل 24 ساعة",
+     "en": "Half the dose q24h"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "ceftazidime",
+  "route": "IV",
+  "metric": "CrCl",
+  "note": {
+   "ar": "النشرة تكتب «أقل من 5» للفئة الأخيرة. إذا كانت الجرعة المعتادة أقل، استخدم الأقل.",
+   "en": "The label writes 'less than 5' for the last band. If the usual dose is lower, use the lower dose."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-08-03",
+    "setid": "112c5457-8d71-49f5-b531-9761d7d38c93",
+    "section": "dosage_and_administration",
+    "quote": "50 to 31 1 gram every 12 hours 30 to 16 1 gram every 24 hours 15 to 6 500 mg every 24 hours less than 5 500 mg every 48 hours",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=112c5457-8d71-49f5-b531-9761d7d38c93"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 50",
+    "min": 50.01,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "31-50",
+    "min": 31,
+    "max": 50.01,
+    "dose": {
+     "ar": "1 g q12h",
+     "en": "1 g q12h"
+    }
+   },
+   {
+    "label": "16-30",
+    "min": 16,
+    "max": 31,
+    "dose": {
+     "ar": "1 g q24h",
+     "en": "1 g q24h"
+    }
+   },
+   {
+    "label": "6-15",
+    "min": 6,
+    "max": 16,
+    "dose": {
+     "ar": "500 mg q24h",
+     "en": "500 mg q24h"
+    }
+   },
+   {
+    "label": "≤ 5",
+    "min": 0,
+    "max": 6,
+    "dose": {
+     "ar": "500 mg q48h",
+     "en": "500 mg q48h"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "acyclovir",
+  "route": "IV",
+  "metric": "CrCl",
+  "note": {
+   "ar": "النشرة تستخدم CrCl مصححاً لـ 1.73 m².",
+   "en": "The label uses CrCl per 1.73 m²."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2025-07-18",
+    "setid": "23a7cf9e-f21b-06c2-e063-6394a90aa623",
+    "section": "dosage_and_administration",
+    "quote": "Percent of Recommended Dose Dosing Interval (hours) >50 100% 8 25 to 50 100% 12 10 to 25 100% 24 0 to 10 50%",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23a7cf9e-f21b-06c2-e063-6394a90aa623"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 50",
+    "min": 50.01,
+    "max": null,
+    "dose": {
+     "ar": "100% q8h",
+     "en": "100% q8h"
+    }
+   },
+   {
+    "label": "25-50",
+    "min": 25,
+    "max": 50.01,
+    "dose": {
+     "ar": "100% q12h",
+     "en": "100% q12h"
+    }
+   },
+   {
+    "label": "10-25",
+    "min": 10,
+    "max": 25,
+    "dose": {
+     "ar": "100% q24h",
+     "en": "100% q24h"
+    }
+   },
+   {
+    "label": "< 10",
+    "min": 0,
+    "max": 10,
+    "dose": {
+     "ar": "50% q24h",
+     "en": "50% q24h"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "fluconazole",
+  "route": "PO",
+  "metric": "CrCl",
+  "note": {
+   "ar": "بعد جرعة تحميل كاملة. الجرعة الواحدة للمبيضات المهبلية لا تُعدّل. بعد كل غسيل: 100%.",
+   "en": "After a full loading dose. The single dose for vaginal candidiasis is not adjusted. After each dialysis: 100%."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-16",
+    "setid": "62bd55be-3b18-6c15-e063-6394a90a0cd6",
+    "section": "dosage_and_administration",
+    "quote": "an initial loading dose of 50 mg to 400 mg should be given. After the loading dose, the daily dose (according to indication) should be based on the following summary: Creatinine Clearance (mL/min) Recommended Dose (%) > 50 100 ≤",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62bd55be-3b18-6c15-e063-6394a90a0cd6"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 50",
+    "min": 50.01,
+    "max": null,
+    "dose": {
+     "ar": "100%",
+     "en": "100%"
+    }
+   },
+   {
+    "label": "≤ 50",
+    "min": 0,
+    "max": 50.01,
+    "dose": {
+     "ar": "50%",
+     "en": "50%"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "piperacillin + tazobactam",
+  "route": "IV",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-12",
+    "setid": "668a2730-e95a-4639-a506-ae95a6502ca1",
+    "section": "dosage_and_administration",
+    "quote": "Greater than 40 mL/min 3.375 every 6 hours 4.5 every 6 hours 20 to 40 mL/min b 2.25 every 6 hours 3.375 every 6 hours Less than 20 mL/min b 2.25 every 8 hours 2.25 every 6 hours Hemodialysis c 2.25 every 12 hours 2.25",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=668a2730-e95a-4639-a506-ae95a6502ca1"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 40",
+    "min": 40.01,
+    "max": null,
+    "dose": {
+     "ar": "3.375 g كل 6 ساعات (ذات الرئة بالمستشفى: 4.5 g كل 6 ساعات)",
+     "en": "3.375 g q6h (nosocomial pneumonia: 4.5 g q6h)"
+    }
+   },
+   {
+    "label": "20-40",
+    "min": 20,
+    "max": 40.01,
+    "dose": {
+     "ar": "2.25 g كل 6 ساعات (ذات الرئة: 3.375 g كل 6 ساعات)",
+     "en": "2.25 g q6h (nosocomial pneumonia: 3.375 g q6h)"
+    }
+   },
+   {
+    "label": "< 20",
+    "min": 0,
+    "max": 20,
+    "dose": {
+     "ar": "2.25 g كل 8 ساعات (ذات الرئة: 2.25 g كل 6 ساعات)",
+     "en": "2.25 g q8h (nosocomial pneumonia: 2.25 g q6h)"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "sulfamethoxazole + trimethoprim",
+  "route": "PO",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-14",
+    "setid": "6d8710dd-2412-4d2a-acf4-06718b7409b7",
+    "section": "dosage_and_administration",
+    "quote": "When renal function is impaired, a reduced dosage should be employed using the following table: Creatinine Clearance (mL/min) Recommended Dosage Regimen Above 30 Usual standard regimen 15–30 ½ the usual regimen Below 15 Use not",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d8710dd-2412-4d2a-acf4-06718b7409b7"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 30",
+    "min": 30.01,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "15-30",
+    "min": 15,
+    "max": 30.01,
+    "dose": {
+     "ar": "نصف الجرعة المعتادة",
+     "en": "Half the usual regimen"
+    }
+   },
+   {
+    "label": "< 15",
+    "min": 0,
+    "max": 15,
+    "dose": {
+     "ar": "لا يُنصح به",
+     "en": "Not recommended"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "enoxaparin",
+  "route": "SC",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-04",
+    "setid": "45a66675-b159-42b8-9f18-ff80f28e1503",
+    "section": "dosage_and_administration",
+    "quote": "Table 1 Dosage Regimens for Patients with Severe Renal Impairment (creatinine clearance <30 mL/minute) Indication Dosage Regimen Prophylaxis in abdominal surgery 30 mg administered subcutaneously once daily Prophylaxis",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503"
+   },
+   {
+    "src": "FDA label, 2026-12-04",
+    "setid": "45a66675-b159-42b8-9f18-ff80f28e1503",
+    "section": "dosage_and_administration",
+    "quote": "treatment of acute deep vein thrombosis without pulmonary embolism, when administered in conjunction with warfarin sodium 1 mg/kg administered subcutaneously once daily",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45a66675-b159-42b8-9f18-ff80f28e1503"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 30",
+    "min": 30,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة مع مراقبة النزف",
+     "en": "Usual dose; watch for bleeding"
+    }
+   },
+   {
+    "label": "< 30",
+    "min": 0,
+    "max": 30,
+    "dose": {
+     "ar": "وقاية: 30 mg مرة يومياً. علاج DVT: 1 mg/kg مرة يومياً",
+     "en": "Prophylaxis: 30 mg once daily. DVT treatment: 1 mg/kg once daily"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "famotidine",
+  "route": "PO",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2026-11-19",
+    "setid": "3ab235f4-da59-4a92-ad6b-c76cf3ecd985",
+    "section": "dosage_and_administration",
+    "quote": "Active duodenal ulcer (DU) 20 mg once daily; or 40 mg every other day 20 mg every other day a Active gastric ulcer 20 mg once daily; or 40 mg every other day 20 mg every other day a",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3ab235f4-da59-4a92-ad6b-c76cf3ecd985"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 60",
+    "min": 60,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "30-60",
+    "min": 30,
+    "max": 60,
+    "dose": {
+     "ar": "قرحة نشطة: 20 mg يومياً أو 40 mg يوماً بعد يوم",
+     "en": "Active ulcer: 20 mg daily, or 40 mg every other day"
+    }
+   },
+   {
+    "label": "< 30",
+    "min": 0,
+    "max": 30,
+    "dose": {
+     "ar": "قرحة نشطة: 20 mg يوماً بعد يوم",
+     "en": "Active ulcer: 20 mg every other day"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "amoxicillin",
+  "route": "PO",
+  "metric": "GFR",
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-15",
+    "setid": "42f935ca-45ba-4b3e-8b40-9b2d4eb56281",
+    "section": "dosage_and_administration",
+    "quote": "Severely impaired patients with a glomerular filtration rate of < 30 m L/min. should not receive a 875 mg dose. Patients with a glomerular filtration rate of 10 to 30 m L/min should receive 500 mg or 250 mg every 12 hours, depending on the severity of the infection. Patients with a glomerular filtration rate less than 10 m L/min should receive 500 mg or 250 mg every 24 hours, depending",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=42f935ca-45ba-4b3e-8b40-9b2d4eb56281"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 30",
+    "min": 30,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "10-30",
+    "min": 10,
+    "max": 30,
+    "dose": {
+     "ar": "250 أو 500 mg كل 12 ساعة، وممنوع 875 mg",
+     "en": "250 or 500 mg q12h; do not use 875 mg"
+    }
+   },
+   {
+    "label": "< 10",
+    "min": 0,
+    "max": 10,
+    "dose": {
+     "ar": "250 or 500 mg q24h",
+     "en": "250 or 500 mg q24h"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "metformin",
+  "route": "PO",
+  "metric": "eGFR",
+  "ev": [
+   {
+    "src": "FDA label, 2026-12-18",
+    "setid": "0f251f2c-97f3-4048-84f2-81fea03685aa",
+    "section": "dosage_and_administration",
+    "quote": "Do not use in patients with eGFR below 30 mL/minute/1.73 m 2 ( 2.4 ) o Initiation is not recommended in patients with eGFR between 30 to 45 mL/minute/1.73 m 2 ( 2.4 ) o Assess risk/benefit of continuing if eGFR falls below 45 mL/minute/1.73 m 2 ( 2.4 ) o Discontinue if eGFR falls below 30 mL/minute/1.73 m 2 ( 2.4 )",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0f251f2c-97f3-4048-84f2-81fea03685aa"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 45",
+    "min": 45,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "30-45",
+    "min": 30,
+    "max": 45,
+    "dose": {
+     "ar": "لا تبدأ به. إن كان المريض عليه، أعد تقييم الفائدة والخطر",
+     "en": "Do not start. If already taking it, reassess benefit and risk"
+    }
+   },
+   {
+    "label": "< 30",
+    "min": 0,
+    "max": 30,
+    "dose": {
+     "ar": "ممنوع، أوقفه",
+     "en": "Contraindicated; stop it"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "allopurinol",
+  "route": "PO",
+  "metric": "eGFR",
+  "note": {
+   "ar": "جرعة بدء لمرض النقرس عند البالغين فقط.",
+   "en": "Starting dose for adult gout only."
+  },
+  "ev": [
+   {
+    "src": "FDA label, 2024-07-08",
+    "setid": "005048dd-844f-468c-bf56-1a09727e3477",
+    "section": "dosage_and_administration",
+    "quote": "Dosage in Adult Patients with Gout eGFR Initial Dosage > 60 mL/minute No dosage modification > 30 to 60 mL/minute 50 mg daily > 15 to 30 mL/minute 50 mg every other day 5 to 15 mL/minute 50 mg twice weekly < 5 mL/minute 50 mg once weekly The maximum dosage that should",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=005048dd-844f-468c-bf56-1a09727e3477"
+   }
+  ],
+  "bands": [
+   {
+    "label": "> 60",
+    "min": 60.01,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "30-60",
+    "min": 30.01,
+    "max": 60.01,
+    "dose": {
+     "ar": "50 mg daily",
+     "en": "50 mg daily"
+    }
+   },
+   {
+    "label": "15-30",
+    "min": 15.01,
+    "max": 30.01,
+    "dose": {
+     "ar": "50 mg every other day",
+     "en": "50 mg every other day"
+    }
+   },
+   {
+    "label": "5-15",
+    "min": 5,
+    "max": 15.01,
+    "dose": {
+     "ar": "50 mg twice weekly",
+     "en": "50 mg twice weekly"
+    }
+   },
+   {
+    "label": "< 5",
+    "min": 0,
+    "max": 5,
+    "dose": {
+     "ar": "50 mg once weekly",
+     "en": "50 mg once weekly"
+    }
+   }
+  ]
+ },
+ {
+  "drug": "nitrofurantoin",
+  "route": "PO",
+  "metric": "CrCl",
+  "ev": [
+   {
+    "src": "FDA label, 2026-07-17",
+    "setid": "536ed022-db80-492d-b6ab-809855ea90fb",
+    "section": "contraindications",
+    "quote": "Anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) are contraindications. Treatment of",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=536ed022-db80-492d-b6ab-809855ea90fb"
+   }
+  ],
+  "bands": [
+   {
+    "label": "≥ 60",
+    "min": 60,
+    "max": null,
+    "dose": {
+     "ar": "الجرعة المعتادة",
+     "en": "Usual dose"
+    }
+   },
+   {
+    "label": "< 60",
+    "min": 0,
+    "max": 60,
+    "dose": {
+     "ar": "ممنوع حسب النشرة",
+     "en": "Contraindicated per label"
+    }
+   }
+  ]
+ }
+]
